@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fidera//Ayudas publicas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:949218@fidera
+DTSTAMP:20271030T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Último día: Castilla-La Mancha: ayudas por contratar a jóvenes e
+ n 2027
+DESCRIPTION:Bolsa total de 3.034.130 € a repartir entre 4 líneas. El imp
+ orte por contrato: consultar bases.\nPlazo: Hasta el 30 de octubre de 2027
+ . Si ya has contratado desde el 1 de octubre de 2026\, tienes un mes desde
+  el día siguiente a la publicación en el DOCM. Para contratos nuevos\, u
+ n mes desde que firmes el contrato.\nCómo pedirla: https://www.jccm.es/\n
+ Ficha oficial (Fuente: BDNS): https://www.infosubvenciones.es/bdnstrans/GE
+ /es/convocatorias/949218\nComprueba siempre las bases oficiales. Fidera
+URL:https://www.jccm.es/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quedan 3 días para pedir: Castilla-La Mancha: ayudas por contr
+ atar a jóvenes en 2027
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

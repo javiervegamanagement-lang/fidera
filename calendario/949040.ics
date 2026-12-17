@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fidera//Ayudas publicas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:949040@fidera
+DTSTAMP:20271130T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Último día: CLM: ayudas por contratar indefinido o ampliar jornad
+ a (2027)
+DESCRIPTION:Bolsa total de 4.340.000 € para 2027 (4.240.000 € para la l
+ ínea 1 y 100.000 € para la línea 2). Importe por contrato: consultar b
+ ases.\nPlazo: Hasta el 30 de noviembre de 2027. Línea 1: un mes desde el 
+ inicio del contrato\; línea 2: un mes desde el cambio de jornada. Si el c
+ ontrato o el cambio es desde el 1 de noviembre de 2026 hasta la publicaci
+ ón en el DOCM\, tienes un mes desde el día siguiente a esa publicación.
+ \nCómo pedirla: https://www.jccm.es\nFicha oficial (Fuente: BDNS): https:
+ //www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949040\nComprueba 
+ siempre las bases oficiales. Fidera
+URL:https://www.jccm.es
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quedan 3 días para pedir: CLM: ayudas por contratar indefinido
+  o ampliar jornada (2027)
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
