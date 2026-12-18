@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fidera//Ayudas publicas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:949378@fidera
+DTSTAMP:20271130T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Último día: Cursos para desempleados con compromiso de contrataci
+ ón (CLM)
+DESCRIPTION:Bolsa total de 4.777.000 € (3.650.000 € por orden de llegad
+ a\, el resto en concesión directa). Por curso: horas × alumnos × import
+ e del módulo.\nPlazo: Hasta el 30 de noviembre de 2027\, desde el día si
+ guiente a su publicación en el DOCM. Se resuelve por orden de presentaci
+ ón hasta que se agote el dinero.\nCómo pedirla: https://www.jccm.es\nFic
+ ha oficial (Fuente: BDNS): https://www.infosubvenciones.es/bdnstrans/GE/es
+ /convocatorias/949378\nComprueba siempre las bases oficiales. Fidera
+URL:https://www.jccm.es
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quedan 3 días para pedir: Cursos para desempleados con comprom
+ iso de contratación (CLM)
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
