@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fidera//Ayudas publicas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:951266@fidera
+DTSTAMP:20270930T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Último día: Castilla-La Mancha: ayudas 2027 a empresas de inclusi
+ ón laboral
+DESCRIPTION:Bolsa total de 1.200.000 € a repartir (900.000 € para empre
+ sas de iniciativa social y 300.000 € para las demás). Importe por empre
+ sa: consultar bases.\nPlazo: Hasta el 30 de septiembre de 2027. Empieza el
+  día siguiente a la publicación en el DOCM.\nCómo pedirla: https://www.
+ jccm.es\nFicha oficial (Fuente: BDNS): https://www.infosubvenciones.es/bdn
+ strans/GE/es/convocatorias/951266\nComprueba siempre las bases oficiales. 
+ Fidera
+URL:https://www.jccm.es
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quedan 3 días para pedir: Castilla-La Mancha: ayudas 2027 a em
+ presas de inclusión laboral
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

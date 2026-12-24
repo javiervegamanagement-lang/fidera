@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fidera//Ayudas publicas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:951468@fidera
+DTSTAMP:20270715T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Último día: Castilla-La Mancha 2027: ayudas para autónomos y tar
+ ifa plana
+DESCRIPTION:Bolsa total de 24.000.000 € en 2027: línea 1 (6.896.000 €)
+ \, línea 2 (9.592.000 €)\, línea 3 (4.512.000 €) y línea 4 (3.000.0
+ 00 €). Importe por persona: consultar bases.\nPlazo: Hasta el 15 de juli
+ o de 2027. Empieza el día siguiente a publicarse la resolución y su extr
+ acto en el DOCM.\nCómo pedirla: https://www.jccm.es\nFicha oficial (Fuent
+ e: BDNS): https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/95
+ 1468\nComprueba siempre las bases oficiales. Fidera
+URL:https://www.jccm.es
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quedan 3 días para pedir: Castilla-La Mancha 2027: ayudas para
+  autónomos y tarifa plana
+TRIGGER:-P2DT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
