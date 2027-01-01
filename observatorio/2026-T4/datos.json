@@ -1,0 +1,4106 @@
+{
+ "trimestre": "2026-T4",
+ "desde": "2026-10-01",
+ "hasta": "2026-12-31",
+ "generado": "2027-01-01",
+ "provincias": {
+  "A Coruña": {
+   "provincia": "A Coruña",
+   "convocatorias": 59,
+   "estatales": 14,
+   "presupuesto": 205701706,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 1,
+    "Diputación / Cabildo / Consell": 9,
+    "Comunidad autónoma": 34,
+    "Estado": 14,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 12,
+   "por_sector": {
+    "agricultura": 14,
+    "profesionales": 8,
+    "comercio": 3,
+    "industria": 3,
+    "construccion": 3,
+    "transporte": 2,
+    "peluqueria_estetica": 2,
+    "talleres_vehiculos": 2,
+    "transporte_autonomo": 2,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Ortigueira",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Orden de 14 de diciembre de 2026 por la que se establecen las bases reguladoras de las ayudas destinadas a las personas agricultoras jóvenes, en el marco del Plan estratégico de la política agraria común de España 2023-2027, cofinanciadas por el Fondo Eur",
+     "organo": "GALICIA / CONSELLERÍA DEL MEDIO RURAL",
+     "presupuesto": 44168000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949483"
+    },
+    {
+     "titulo": "Bases reguladoras atracción de empresas 2027, concurrencia no competitiva, cofinanciadas FEDER",
+     "organo": "GALICIA / INSTITUTO GALLEGO DE PROMOCIÓN ECONÓMICA (IGAPE)",
+     "presupuesto": 30000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951181"
+    },
+    {
+     "titulo": "Bases reguladoras dos préstamos IF FTJ 2027, concurrencia competitiva",
+     "organo": "GALICIA / INSTITUTO GALLEGO DE PROMOCIÓN ECONÓMICA (IGAPE)",
+     "presupuesto": 29000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951273"
+    },
+    {
+     "titulo": "Resolución por la que se establecen las bases reguladoras del programa de ayudas para la promoción de vivienda asequible en la Comunidad Autónoma de Galicia y se procede a su convocatoria para el año 2027, con carácter plurianual.",
+     "organo": "GALICIA / INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
+     "presupuesto": 26685200,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949533"
+    },
+    {
+     "titulo": "Bases reguladoras y convocatorias para 22025 de subvenciones para proyectos singulares de mejora de la sostenibilidad energética en empresas del sector industrial de la provincia de A Coruña",
+     "organo": "GALICIA / INSTITUTO ENERGÉTICO DE GALICIA (INEGA)",
+     "presupuesto": 12500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939312"
+    }
+   ]
+  },
+  "Lugo": {
+   "provincia": "Lugo",
+   "convocatorias": 53,
+   "estatales": 14,
+   "presupuesto": 179483706,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 4,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 33,
+    "Estado": 14,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 11,
+   "por_sector": {
+    "agricultura": 15,
+    "industria": 3,
+    "construccion": 3,
+    "comercio": 2,
+    "transporte": 2,
+    "peluqueria_estetica": 2,
+    "talleres_vehiculos": 2,
+    "transporte_autonomo": 2,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Xove",
+     "convocatorias": 3
+    },
+    {
+     "nombre": "Lugo",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Orden de 14 de diciembre de 2026 por la que se establecen las bases reguladoras de las ayudas destinadas a las personas agricultoras jóvenes, en el marco del Plan estratégico de la política agraria común de España 2023-2027, cofinanciadas por el Fondo Eur",
+     "organo": "GALICIA / CONSELLERÍA DEL MEDIO RURAL",
+     "presupuesto": 44168000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949483"
+    },
+    {
+     "titulo": "Bases reguladoras atracción de empresas 2027, concurrencia no competitiva, cofinanciadas FEDER",
+     "organo": "GALICIA / INSTITUTO GALLEGO DE PROMOCIÓN ECONÓMICA (IGAPE)",
+     "presupuesto": 30000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951181"
+    },
+    {
+     "titulo": "Bases reguladoras dos préstamos IF FTJ 2027, concurrencia competitiva",
+     "organo": "GALICIA / INSTITUTO GALLEGO DE PROMOCIÓN ECONÓMICA (IGAPE)",
+     "presupuesto": 29000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951273"
+    },
+    {
+     "titulo": "Resolución por la que se establecen las bases reguladoras del programa de ayudas para la promoción de vivienda asequible en la Comunidad Autónoma de Galicia y se procede a su convocatoria para el año 2027, con carácter plurianual.",
+     "organo": "GALICIA / INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
+     "presupuesto": 26685200,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949533"
+    },
+    {
+     "titulo": "Ayudas a las inversiones para la elaboración y comercialización de productos vitícolas",
+     "organo": "GALICIA / CONSELLERÍA DEL MEDIO RURAL",
+     "presupuesto": 7000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949447"
+    }
+   ]
+  },
+  "Ourense": {
+   "provincia": "Ourense",
+   "convocatorias": 51,
+   "estatales": 14,
+   "presupuesto": 179155706,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 2,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 33,
+    "Estado": 14,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 11,
+   "por_sector": {
+    "agricultura": 16,
+    "industria": 3,
+    "construccion": 3,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "comercio": 2,
+    "transporte": 2,
+    "transporte_autonomo": 2,
+    "hosteleria": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Vilariño de Conso",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "O Bolo",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Orden de 14 de diciembre de 2026 por la que se establecen las bases reguladoras de las ayudas destinadas a las personas agricultoras jóvenes, en el marco del Plan estratégico de la política agraria común de España 2023-2027, cofinanciadas por el Fondo Eur",
+     "organo": "GALICIA / CONSELLERÍA DEL MEDIO RURAL",
+     "presupuesto": 44168000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949483"
+    },
+    {
+     "titulo": "Bases reguladoras atracción de empresas 2027, concurrencia no competitiva, cofinanciadas FEDER",
+     "organo": "GALICIA / INSTITUTO GALLEGO DE PROMOCIÓN ECONÓMICA (IGAPE)",
+     "presupuesto": 30000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951181"
+    },
+    {
+     "titulo": "Bases reguladoras dos préstamos IF FTJ 2027, concurrencia competitiva",
+     "organo": "GALICIA / INSTITUTO GALLEGO DE PROMOCIÓN ECONÓMICA (IGAPE)",
+     "presupuesto": 29000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951273"
+    },
+    {
+     "titulo": "Resolución por la que se establecen las bases reguladoras del programa de ayudas para la promoción de vivienda asequible en la Comunidad Autónoma de Galicia y se procede a su convocatoria para el año 2027, con carácter plurianual.",
+     "organo": "GALICIA / INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
+     "presupuesto": 26685200,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949533"
+    },
+    {
+     "titulo": "Ayudas a las inversiones para la elaboración y comercialización de productos vitícolas",
+     "organo": "GALICIA / CONSELLERÍA DEL MEDIO RURAL",
+     "presupuesto": 7000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949447"
+    }
+   ]
+  },
+  "Pontevedra": {
+   "provincia": "Pontevedra",
+   "convocatorias": 51,
+   "estatales": 14,
+   "presupuesto": 179194206,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 2,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 33,
+    "Estado": 14,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 11,
+   "por_sector": {
+    "agricultura": 14,
+    "industria": 3,
+    "construccion": 3,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "comercio": 2,
+    "transporte": 2,
+    "transporte_autonomo": 2,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "A Estrada",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Vilagarcía de Arousa",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Orden de 14 de diciembre de 2026 por la que se establecen las bases reguladoras de las ayudas destinadas a las personas agricultoras jóvenes, en el marco del Plan estratégico de la política agraria común de España 2023-2027, cofinanciadas por el Fondo Eur",
+     "organo": "GALICIA / CONSELLERÍA DEL MEDIO RURAL",
+     "presupuesto": 44168000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949483"
+    },
+    {
+     "titulo": "Bases reguladoras atracción de empresas 2027, concurrencia no competitiva, cofinanciadas FEDER",
+     "organo": "GALICIA / INSTITUTO GALLEGO DE PROMOCIÓN ECONÓMICA (IGAPE)",
+     "presupuesto": 30000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951181"
+    },
+    {
+     "titulo": "Bases reguladoras dos préstamos IF FTJ 2027, concurrencia competitiva",
+     "organo": "GALICIA / INSTITUTO GALLEGO DE PROMOCIÓN ECONÓMICA (IGAPE)",
+     "presupuesto": 29000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951273"
+    },
+    {
+     "titulo": "Resolución por la que se establecen las bases reguladoras del programa de ayudas para la promoción de vivienda asequible en la Comunidad Autónoma de Galicia y se procede a su convocatoria para el año 2027, con carácter plurianual.",
+     "organo": "GALICIA / INSTITUTO GALLEGO DE LA VIVIENDA Y SUELO (IGVS)",
+     "presupuesto": 26685200,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949533"
+    },
+    {
+     "titulo": "Ayudas a las inversiones para la elaboración y comercialización de productos vitícolas",
+     "organo": "GALICIA / CONSELLERÍA DEL MEDIO RURAL",
+     "presupuesto": 7000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949447"
+    }
+   ]
+  },
+  "Asturias": {
+   "provincia": "Asturias",
+   "convocatorias": 42,
+   "estatales": 14,
+   "presupuesto": 12713626,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 9,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 17,
+    "Estado": 14,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "agricultura": 6,
+    "comercio": 5,
+    "construccion": 5,
+    "peluqueria_estetica": 5,
+    "talleres_vehiculos": 5,
+    "transporte_autonomo": 4,
+    "transporte": 2,
+    "industria": 2,
+    "profesionales": 2,
+    "hosteleria": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Avilés",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Piloña",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Valdés",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Siero",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Vegadeo",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "CONVOCATORIA PRESTACIONES SOCIALES DE CARÁCTER ECONÓMICO PARA SITUACIONES DE ESPECIAL NECESIDAD Y/O EMERGENCIA SOCIAL. AÑO 2027 (Tramitación anticipada)",
+     "organo": "OVIEDO / AYUNTAMIENTO DE OVIEDO",
+     "presupuesto": 3050000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947434"
+    },
+    {
+     "titulo": "RESOLUCIÓN de 30 de diciembre de 2026 por la que se aprueba la convocatoria plurianual de subvenciones para la línea de fomento de contratación y regularización de Seguros Agrarios Combinados en el ejercio 2027 bajo la modadidad de gasto anticipado",
+     "organo": "PRINCIPADO DE ASTURIAS / CONSEJERÍA DE MEDIO RURAL Y POLÍTICA AGRARIA",
+     "presupuesto": 2250000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953244"
+    },
+    {
+     "titulo": "Convocatoria de subvenciones para el uso de Energías Renovables y para Acciones de Ahorro y Eficiencia Energética en el Principado de Asturias para el ejercicio 2027",
+     "organo": "PRINCIPADO DE ASTURIAS / CONSEJERÍA DE CIENCIA, EMPRESAS, FORMACIÓN Y EMPLEO",
+     "presupuesto": 2000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953429"
+    },
+    {
+     "titulo": "RESOLUCIÓN por la que se convocan subvenciones para la mejora del parque de maquinaria, que supongan la eliminación o reducción de riesgos laborales, para el año 2026 y se aplica el gasto autorizado",
+     "organo": "PRINCIPADO DE ASTURIAS / INSTITUTO ASTURIANO DE PREVENCIÓN DE RIESGOS LABORALES",
+     "presupuesto": 755000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/935635"
+    },
+    {
+     "titulo": "Subvenciones para la contratación indefinida de personas jóvenes desempleadas por PYMEs del ámbito territorial del Principado de Asturias",
+     "organo": "PRINCIPADO DE ASTURIAS / SERVICIO PÚBLICO DE EMPLEO DEL PRINCIPADO DE ASTURIAS",
+     "presupuesto": 724726,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946819"
+    }
+   ]
+  },
+  "Cantabria": {
+   "provincia": "Cantabria",
+   "convocatorias": 26,
+   "estatales": 13,
+   "presupuesto": 6612754,
+   "sin_presupuesto": 1,
+   "por_ambito": {
+    "Ayuntamiento": 3,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 8,
+    "Estado": 13,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 3,
+   "por_sector": {
+    "agricultura": 4,
+    "industria": 3,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "hosteleria": 1,
+    "transporte": 1,
+    "construccion": 1,
+    "profesionales": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1,
+    "transporte_autonomo": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Santander",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Polaciones",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Cabezón de la Sal",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "AYUDAS PARA LA REALIZACIÓN DE INVERSIONES PRODUCTIVAS VINCULADAS A CONTRIBUIR A LA MITIGACIÓN-ADAPTACIÓN AL CAMBIO CLIMÁTICO, USO EFICIENTE DE LOS RECURSOS NATURALES Y A LA MODERNIZACIÓN Y/O MEJORA EN EXPLOTACIONES AGRARIAS EN CANTABRIA EN EL",
+     "organo": "CANTABRIA / CONSEJERÍA DE DESARROLLO RURAL, GANADERÍA, PESCA Y ALIMENTACIÓN",
+     "presupuesto": 4000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950707"
+    },
+    {
+     "titulo": "Extracto del Acuerdo de Junta de Gobierno Local de 13 de octubre de 2026, por el que se aprueba la convocatoria de ayudas SANTANDER CREA Y EMPLEA",
+     "organo": "SANTANDER / AYUNTAMIENTO DE SANTANDER",
+     "presupuesto": 1150000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936129"
+    },
+    {
+     "titulo": "Convocatoria de subvenciones en concurrencia competitiva para las inversiones que realicen las empresas turísticas de Cantabria",
+     "organo": "CANTABRIA / CONSEJERÍA DE CULTURA, TURISMO Y DEPORTE",
+     "presupuesto": 560000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/934017"
+    },
+    {
+     "titulo": "Subvención concurrencia competitiva para realizar actividades y proyectos culturales en 2026",
+     "organo": "CANTABRIA / CONSEJERÍA DE CULTURA, TURISMO Y DEPORTE",
+     "presupuesto": 251000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/935767"
+    },
+    {
+     "titulo": "Orden CTD/5/2026, bases reguladoras y convocatoria de subvenciones, en régimen de concurrencia competitiva, a titulares de salas de exhibición cinematográfica, para favorecer la creación de audiencias en Cantabria",
+     "organo": "CANTABRIA / CONSEJERÍA DE CULTURA, TURISMO Y DEPORTE",
+     "presupuesto": 164435,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937796"
+    }
+   ]
+  },
+  "Álava": {
+   "provincia": "Álava",
+   "convocatorias": 29,
+   "estatales": 13,
+   "presupuesto": 13202994,
+   "sin_presupuesto": 1,
+   "por_ambito": {
+    "Ayuntamiento": 3,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 11,
+    "Estado": 13,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 2,
+   "por_sector": {
+    "agricultura": 3,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "industria": 2,
+    "hosteleria": 1,
+    "transporte": 1,
+    "construccion": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1,
+    "transporte_autonomo": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Elciego",
+     "convocatorias": 2
+    },
+    {
+     "nombre": "Ayala/Aiara",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Ayudas extraordinarias AESE 2026 Reglamento UE 1408/2013",
+     "organo": "PAÍS VASCO / DEPARTAMENTO DE ALIMENTACIÓN, DESARROLLO RURAL, AGRICULTURA Y PESCA",
+     "presupuesto": 4948469,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948944"
+    },
+    {
+     "titulo": "AYUDAS PARA LA REDUCCIÓN DE LA PARCIALIDAD NO DESEADA 2026-2027",
+     "organo": "PAÍS VASCO / LANBIDE-SERVICIO VASCO DE EMPLEO",
+     "presupuesto": 3000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/934169"
+    },
+    {
+     "titulo": "Ayudas emprender e incorporación personas a empresa ec. social - Minimis",
+     "organo": "PAÍS VASCO / DEPARTAMENTO DE ECONOMÍA, TRABAJO Y EMPLEO",
+     "presupuesto": 1270000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937019"
+    },
+    {
+     "titulo": "PROYECTOS INTEGRALES DE EMPLEO, FORM.E INSERCIÓN (CONTRATOS) 2026-2027",
+     "organo": "PAÍS VASCO / LANBIDE-SERVICIO VASCO DE EMPLEO",
+     "presupuesto": 1150380,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939182"
+    },
+    {
+     "titulo": "Ayudas de EDLP, año 2026 (Minimis Reg UE 2023/2831)",
+     "organo": "PAÍS VASCO / DEPARTAMENTO DE ALIMENTACIÓN, DESARROLLO RURAL, AGRICULTURA Y PESCA",
+     "presupuesto": 1050000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937669"
+    }
+   ]
+  },
+  "Gipuzkoa": {
+   "provincia": "Gipuzkoa",
+   "convocatorias": 45,
+   "estatales": 13,
+   "presupuesto": 13884292,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 17,
+    "Diputación / Cabildo / Consell": 2,
+    "Comunidad autónoma": 11,
+    "Estado": 13,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 5,
+   "por_sector": {
+    "comercio": 8,
+    "peluqueria_estetica": 6,
+    "talleres_vehiculos": 6,
+    "agricultura": 5,
+    "hosteleria": 4,
+    "bares_restaurantes": 4,
+    "alojamiento": 4,
+    "industria": 3,
+    "transporte": 2,
+    "profesionales": 2,
+    "transporte_autonomo": 2,
+    "construccion": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Donostia/San Sebastián",
+     "convocatorias": 3
+    },
+    {
+     "nombre": "Ordizia",
+     "convocatorias": 2
+    },
+    {
+     "nombre": "Beasain",
+     "convocatorias": 2
+    },
+    {
+     "nombre": "Irura",
+     "convocatorias": 2
+    },
+    {
+     "nombre": "Tolosa",
+     "convocatorias": 2
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Ayudas extraordinarias AESE 2026 Reglamento UE 1408/2013",
+     "organo": "PAÍS VASCO / DEPARTAMENTO DE ALIMENTACIÓN, DESARROLLO RURAL, AGRICULTURA Y PESCA",
+     "presupuesto": 4948469,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948944"
+    },
+    {
+     "titulo": "AYUDAS PARA LA REDUCCIÓN DE LA PARCIALIDAD NO DESEADA 2026-2027",
+     "organo": "PAÍS VASCO / LANBIDE-SERVICIO VASCO DE EMPLEO",
+     "presupuesto": 3000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/934169"
+    },
+    {
+     "titulo": "Ayudas emprender e incorporación personas a empresa ec. social - Minimis",
+     "organo": "PAÍS VASCO / DEPARTAMENTO DE ECONOMÍA, TRABAJO Y EMPLEO",
+     "presupuesto": 1270000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937019"
+    },
+    {
+     "titulo": "PROYECTOS INTEGRALES DE EMPLEO, FORM.E INSERCIÓN (CONTRATOS) 2026-2027",
+     "organo": "PAÍS VASCO / LANBIDE-SERVICIO VASCO DE EMPLEO",
+     "presupuesto": 1150380,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939182"
+    },
+    {
+     "titulo": "Ayudas de EDLP, año 2026 (Minimis Reg UE 2023/2831)",
+     "organo": "PAÍS VASCO / DEPARTAMENTO DE ALIMENTACIÓN, DESARROLLO RURAL, AGRICULTURA Y PESCA",
+     "presupuesto": 1050000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937669"
+    }
+   ]
+  },
+  "Bizkaia": {
+   "provincia": "Bizkaia",
+   "convocatorias": 50,
+   "estatales": 13,
+   "presupuesto": 43086370,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 11,
+    "Diputación / Cabildo / Consell": 14,
+    "Comunidad autónoma": 11,
+    "Estado": 13,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 7,
+   "por_sector": {
+    "peluqueria_estetica": 8,
+    "talleres_vehiculos": 7,
+    "agricultura": 6,
+    "comercio": 4,
+    "hosteleria": 2,
+    "industria": 2,
+    "bares_restaurantes": 2,
+    "construccion": 1,
+    "alojamiento": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Gernika-Lumo",
+     "convocatorias": 2
+    },
+    {
+     "nombre": "Getxo",
+     "convocatorias": 2
+    },
+    {
+     "nombre": "Mungia",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Barakaldo",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Zaldibar",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Programa de subvenciones 2i para el año 2027",
+     "organo": "DIPUTACIÓN FORAL DE BIZKAIA / DIPUTACIÓN FORAL DE BIZKAIA",
+     "presupuesto": 5600000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953126"
+    },
+    {
+     "titulo": "DECRETO FORAL 133/2026 de 23 de diciembre DE LA DFB, por el que se establecen las bases reguladoras y se aprueban las convocatorias de subvenciones del programa para el fomento de iniciativas emprendedoras, del ejercicio 2027. ÁREA 2.",
+     "organo": "DIPUTACIÓN FORAL DE BIZKAIA / DIPUTACIÓN FORAL DE BIZKAIA",
+     "presupuesto": 5408990,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951425"
+    },
+    {
+     "titulo": "DF 111/2026, de 10 de diciembre, por el que se aprueban las bases y convocatoria reguladoras de la concesión de subvenciones para la realización de Inversiones en infraestructuras forestales y en el desarrollo de zonas forestales para 2027.",
+     "organo": "DIPUTACIÓN FORAL DE BIZKAIA / DIPUTACIÓN FORAL DE BIZKAIA",
+     "presupuesto": 5052659,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948370"
+    },
+    {
+     "titulo": "Ayudas extraordinarias AESE 2026 Reglamento UE 1408/2013",
+     "organo": "PAÍS VASCO / DEPARTAMENTO DE ALIMENTACIÓN, DESARROLLO RURAL, AGRICULTURA Y PESCA",
+     "presupuesto": 4948469,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948944"
+    },
+    {
+     "titulo": "Programa de subvenciones 3i para el año 2027",
+     "organo": "DIPUTACIÓN FORAL DE BIZKAIA / DIPUTACIÓN FORAL DE BIZKAIA",
+     "presupuesto": 4600000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951516"
+    }
+   ]
+  },
+  "Navarra": {
+   "provincia": "Navarra",
+   "convocatorias": 46,
+   "estatales": 13,
+   "presupuesto": 68596298,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 5,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 26,
+    "Estado": 13,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 8,
+   "por_sector": {
+    "agricultura": 7,
+    "profesionales": 4,
+    "comercio": 3,
+    "hosteleria": 3,
+    "construccion": 3,
+    "alojamiento": 3,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "transporte": 2,
+    "industria": 2,
+    "transporte_autonomo": 2,
+    "bares_restaurantes": 1,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Viana",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Valtierra",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Tafalla",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Cintruénigo",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Odieta",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Ayudas a la inversión en industrias agroalimentarias. Convocatoria 2027.",
+     "organo": "COMUNIDAD FORAL DE NAVARRA / DEPARTAMENTO DE INDUSTRIA Y DE TRANSICION ECOLOGICA Y DIGITAL EMPRESARIAL",
+     "presupuesto": 13500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946132"
+    },
+    {
+     "titulo": "Convocatoria de ayudas a la Inversión en pymes industriales 2027",
+     "organo": "COMUNIDAD FORAL DE NAVARRA / DEPARTAMENTO DE INDUSTRIA Y DE TRANSICION ECOLOGICA Y DIGITAL EMPRESARIAL",
+     "presupuesto": 11000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945896"
+    },
+    {
+     "titulo": "Ayudas para para actuaciones de eficiencia energética en PYME y gran empresa del sector industrial (2026)",
+     "organo": "COMUNIDAD FORAL DE NAVARRA / DEPARTAMENTO DE INDUSTRIA Y DE TRANSICION ECOLOGICA Y DIGITAL EMPRESARIAL",
+     "presupuesto": 9016893,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/934417"
+    },
+    {
+     "titulo": "Subvención para la ejecución de acciones formativas de Formación Profesional continua",
+     "organo": "COMUNIDAD FORAL DE NAVARRA / DEPARTAMENTO DE EDUCACION",
+     "presupuesto": 8436250,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940234"
+    },
+    {
+     "titulo": "Convocatoria para 2027 de las ayudas a la primera instalación de jóvenes agricultores y agricultoras profesionales en el marco del PEPAC",
+     "organo": "COMUNIDAD FORAL DE NAVARRA / DEPARTAMENTO DE DESARROLLO RURAL Y MEDIO AMBIENTE",
+     "presupuesto": 5320000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953386"
+    }
+   ]
+  },
+  "La Rioja": {
+   "provincia": "La Rioja",
+   "convocatorias": 30,
+   "estatales": 13,
+   "presupuesto": 12471367,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 1,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 13,
+    "Estado": 13,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 2,
+   "por_sector": {
+    "agricultura": 9,
+    "construccion": 2,
+    "peluqueria_estetica": 2,
+    "talleres_vehiculos": 2,
+    "industria": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Calahorra",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Ayudas a inversiones en explotaciones agrarias",
+     "organo": "LA RIOJA / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MUNDO RURAL Y MEDIO AMBIENTE",
+     "presupuesto": 4600000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/934011"
+    },
+    {
+     "titulo": "Ayudas a establecimiento sector agrario",
+     "organo": "LA RIOJA / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MUNDO RURAL Y MEDIO AMBIENTE",
+     "presupuesto": 3500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948339"
+    },
+    {
+     "titulo": "Subvenciones estrategia GAL ADR",
+     "organo": "LA RIOJA / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MUNDO RURAL Y MEDIO AMBIENTE",
+     "presupuesto": 1300000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942447"
+    },
+    {
+     "titulo": "Subvenciones estrategia GAL CEIP",
+     "organo": "LA RIOJA / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MUNDO RURAL Y MEDIO AMBIENTE",
+     "presupuesto": 800000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942317"
+    },
+    {
+     "titulo": "Subvenciones estrategia GAL ADRA",
+     "organo": "LA RIOJA / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MUNDO RURAL Y MEDIO AMBIENTE",
+     "presupuesto": 800000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942448"
+    }
+   ]
+  },
+  "Huesca": {
+   "provincia": "Huesca",
+   "convocatorias": 27,
+   "estatales": 13,
+   "presupuesto": 36484720,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 2,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 9,
+    "Estado": 13,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "agricultura": 4,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "industria": 1,
+    "construccion": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Boltaña",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Fraga",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Orden AGA/1616/2026, de 4 de noviembre, bases reguladoras y se convocan las ayudas financieras de emergencia destinadas a compensar parcialmente las pérdidas económicas de agricultores y ganaderos derivadas del incremento costes crisis Oriente Próximo",
+     "organo": "ARAGÓN / DIRECCIÓN GENERAL DE PRODUCCIÓN AGRARIA",
+     "presupuesto": 13632078,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940186"
+    },
+    {
+     "titulo": "ORDEN Consejera de Economía, Competitividad y Empleo se aprueba para 2026 la convocatoria de subvenciones para el desarrollo del Plan WAVE PLUS Ocupados, destinado a la actualización de las competencias laborales y mejora de la empleabilidad",
+     "organo": "ARAGÓN / INSTITUTO ARAGONÉS DE EMPLEO (INAEM)",
+     "presupuesto": 8983840,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940652"
+    },
+    {
+     "titulo": "ORDEN de Consejera Economía, Competitividad, Empleo, por la que se aprueba para el 2026 convocatoria subvenciones para el desarrollo del Plan WAVE PLUS Desempleados, destinado a la actualización de las competencias laborales y mejora de la empleabilidad.",
+     "organo": "ARAGÓN / INSTITUTO ARAGONÉS DE EMPLEO (INAEM)",
+     "presupuesto": 3000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936188"
+    },
+    {
+     "titulo": "ORDEN AGA/1681/2026, de 7 de noviembre, por la que se convocan subvenciones para la promoción del vino en los mercados de terceros países, para el periodo de ejecución comprendido entre 1 de marzo y el 31 de diciembre de 2027 (ejercicio financiero 2028)",
+     "organo": "ARAGÓN / DIRECCIÓN GENERAL DE INNOVACIÓN Y PROMOCIÓN AGROALIMENTARIA",
+     "presupuesto": 3000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/941068"
+    },
+    {
+     "titulo": "Orden de la Vicepresidenta y Consejera de Presidencia, Justicia, Cultura y Deporte por la que se convocan ayudas para sociedades anónimas deportivas aragonesas para la temporada deportiva 2025/2026.",
+     "organo": "ARAGÓN / D. GRAL. DE DEPORTE",
+     "presupuesto": 3000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/943471"
+    }
+   ]
+  },
+  "Teruel": {
+   "provincia": "Teruel",
+   "convocatorias": 27,
+   "estatales": 13,
+   "presupuesto": 36487720,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 1,
+    "Diputación / Cabildo / Consell": 2,
+    "Comunidad autónoma": 9,
+    "Estado": 13,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "agricultura": 5,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "industria": 1,
+    "construccion": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Alcañiz",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Orden AGA/1616/2026, de 4 de noviembre, bases reguladoras y se convocan las ayudas financieras de emergencia destinadas a compensar parcialmente las pérdidas económicas de agricultores y ganaderos derivadas del incremento costes crisis Oriente Próximo",
+     "organo": "ARAGÓN / DIRECCIÓN GENERAL DE PRODUCCIÓN AGRARIA",
+     "presupuesto": 13632078,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940186"
+    },
+    {
+     "titulo": "ORDEN Consejera de Economía, Competitividad y Empleo se aprueba para 2026 la convocatoria de subvenciones para el desarrollo del Plan WAVE PLUS Ocupados, destinado a la actualización de las competencias laborales y mejora de la empleabilidad",
+     "organo": "ARAGÓN / INSTITUTO ARAGONÉS DE EMPLEO (INAEM)",
+     "presupuesto": 8983840,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940652"
+    },
+    {
+     "titulo": "ORDEN de Consejera Economía, Competitividad, Empleo, por la que se aprueba para el 2026 convocatoria subvenciones para el desarrollo del Plan WAVE PLUS Desempleados, destinado a la actualización de las competencias laborales y mejora de la empleabilidad.",
+     "organo": "ARAGÓN / INSTITUTO ARAGONÉS DE EMPLEO (INAEM)",
+     "presupuesto": 3000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936188"
+    },
+    {
+     "titulo": "ORDEN AGA/1681/2026, de 7 de noviembre, por la que se convocan subvenciones para la promoción del vino en los mercados de terceros países, para el periodo de ejecución comprendido entre 1 de marzo y el 31 de diciembre de 2027 (ejercicio financiero 2028)",
+     "organo": "ARAGÓN / DIRECCIÓN GENERAL DE INNOVACIÓN Y PROMOCIÓN AGROALIMENTARIA",
+     "presupuesto": 3000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/941068"
+    },
+    {
+     "titulo": "Orden de la Vicepresidenta y Consejera de Presidencia, Justicia, Cultura y Deporte por la que se convocan ayudas para sociedades anónimas deportivas aragonesas para la temporada deportiva 2025/2026.",
+     "organo": "ARAGÓN / D. GRAL. DE DEPORTE",
+     "presupuesto": 3000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/943471"
+    }
+   ]
+  },
+  "Zaragoza": {
+   "provincia": "Zaragoza",
+   "convocatorias": 29,
+   "estatales": 13,
+   "presupuesto": 36662244,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 4,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 9,
+    "Estado": 13,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "agricultura": 4,
+    "comercio": 3,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "construccion": 2,
+    "transporte": 1,
+    "industria": 1,
+    "transporte_autonomo": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Caspe",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Cariñena",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Borja",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Cuarte de Huerva",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Orden AGA/1616/2026, de 4 de noviembre, bases reguladoras y se convocan las ayudas financieras de emergencia destinadas a compensar parcialmente las pérdidas económicas de agricultores y ganaderos derivadas del incremento costes crisis Oriente Próximo",
+     "organo": "ARAGÓN / DIRECCIÓN GENERAL DE PRODUCCIÓN AGRARIA",
+     "presupuesto": 13632078,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940186"
+    },
+    {
+     "titulo": "ORDEN Consejera de Economía, Competitividad y Empleo se aprueba para 2026 la convocatoria de subvenciones para el desarrollo del Plan WAVE PLUS Ocupados, destinado a la actualización de las competencias laborales y mejora de la empleabilidad",
+     "organo": "ARAGÓN / INSTITUTO ARAGONÉS DE EMPLEO (INAEM)",
+     "presupuesto": 8983840,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940652"
+    },
+    {
+     "titulo": "ORDEN de Consejera Economía, Competitividad, Empleo, por la que se aprueba para el 2026 convocatoria subvenciones para el desarrollo del Plan WAVE PLUS Desempleados, destinado a la actualización de las competencias laborales y mejora de la empleabilidad.",
+     "organo": "ARAGÓN / INSTITUTO ARAGONÉS DE EMPLEO (INAEM)",
+     "presupuesto": 3000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936188"
+    },
+    {
+     "titulo": "ORDEN AGA/1681/2026, de 7 de noviembre, por la que se convocan subvenciones para la promoción del vino en los mercados de terceros países, para el periodo de ejecución comprendido entre 1 de marzo y el 31 de diciembre de 2027 (ejercicio financiero 2028)",
+     "organo": "ARAGÓN / DIRECCIÓN GENERAL DE INNOVACIÓN Y PROMOCIÓN AGROALIMENTARIA",
+     "presupuesto": 3000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/941068"
+    },
+    {
+     "titulo": "Orden de la Vicepresidenta y Consejera de Presidencia, Justicia, Cultura y Deporte por la que se convocan ayudas para sociedades anónimas deportivas aragonesas para la temporada deportiva 2025/2026.",
+     "organo": "ARAGÓN / D. GRAL. DE DEPORTE",
+     "presupuesto": 3000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/943471"
+    }
+   ]
+  },
+  "Madrid": {
+   "provincia": "Madrid",
+   "convocatorias": 45,
+   "estatales": 13,
+   "presupuesto": 103351512,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 12,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 15,
+    "Estado": 13,
+    "Otros organismos": 4
+   },
+   "para_cualquier_negocio": 7,
+   "por_sector": {
+    "agricultura": 6,
+    "comercio": 3,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "industria": 2,
+    "hosteleria": 1,
+    "transporte": 1,
+    "construccion": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1,
+    "transporte_autonomo": 1,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Madrid",
+     "convocatorias": 4
+    },
+    {
+     "nombre": "Alcalá de Henares",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Torrejón de Ardoz",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Colmenar Viejo",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Pozuelo de Alarcón",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "FINANC. ESTATAL-TA 2027: COSTE SALARIAL EMPRESAS INICIATIVA SOCIAL",
+     "organo": "COMUNIDAD DE MADRID / CONSEJERÍA ECONOMÍA, HACIENDA Y EMPLEO",
+     "presupuesto": 42000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952892"
+    },
+    {
+     "titulo": "AYUDAS ACTUACIONES EFICIENCIA ENERGÉTICA EN PYME Y GRAN EMP. SECTOR INDUSTR",
+     "organo": "COMUNIDAD DE MADRID / CONSEJERÍA DE MEDIO AMBIENTE, AGRICULTURA E INTERIOR",
+     "presupuesto": 30000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948626"
+    },
+    {
+     "titulo": "COMPROMISO CONTRATACIÓN DESEMP.CONCE DIRECTA ANTICIPADA 2027 L2 - ENTIDADES",
+     "organo": "COMUNIDAD DE MADRID / CONSEJERÍA ECONOMÍA, HACIENDA Y EMPLEO",
+     "presupuesto": 4560000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942347"
+    },
+    {
+     "titulo": "COMPROMISO CONTRATACIÓN DESEMP.CONCE DIRECTA ANTICIPADA 2027. L1-EMPRESAS",
+     "organo": "COMUNIDAD DE MADRID / CONSEJERÍA ECONOMÍA, HACIENDA Y EMPLEO",
+     "presupuesto": 3040000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942348"
+    },
+    {
+     "titulo": "AYUDAS A LA INVERSIÓN PARA PALIAR EFECTOS DE INCENCIOS EN ZONA OESTE CM",
+     "organo": "COMUNIDAD DE MADRID / CONSEJERÍA ECONOMÍA, HACIENDA Y EMPLEO",
+     "presupuesto": 3000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/938238"
+    }
+   ]
+  },
+  "Ávila": {
+   "provincia": "Ávila",
+   "convocatorias": 30,
+   "estatales": 13,
+   "presupuesto": 149828199,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 1,
+    "Diputación / Cabildo / Consell": 2,
+    "Comunidad autónoma": 12,
+    "Estado": 13,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 6,
+   "por_sector": {
+    "agricultura": 7,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "industria": 2,
+    "comercio": 1,
+    "hosteleria": 1,
+    "construccion": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "El Barco de Ávila",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental, por la que se convocan para el año 2027 las subvenciones destinadas a la mejora de las estructuras de producción de las explotaciones agrarias.",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 100000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952992"
+    },
+    {
+     "titulo": "Orden de 3/11/2026, de AGR, por la que se convocan determinadas subvenciones a la transformación de los productos agrarios, silvícolas y de la alimentación en Castilla y León amparadas por la intervención 6842.2 del PEPAC - Línea J02",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 35000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939373"
+    },
+    {
+     "titulo": "Orden de 2 de noviembre de 2026, de la Consejería de Industria, Universidades, empleo y comercio por la que se convocan subvenciones destinadas a la financiación de costes salariales de trabajadores con discapacidad en los centros especiales de empleo.",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
+     "presupuesto": 8500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939465"
+    },
+    {
+     "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural Y Política Ambiental por la que se convocan para el año 2028 las ayudas por la prestación del servicio de asesoramiento a las explotaciones",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 2000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952098"
+    },
+    {
+     "titulo": "ORDEN de 23 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental por la que se convocan, para el año 2027, ayudas para acciones de formación, información y demostración en el marco del PEPAC 2023/2027",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 1000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951598"
+    }
+   ]
+  },
+  "Burgos": {
+   "provincia": "Burgos",
+   "convocatorias": 30,
+   "estatales": 13,
+   "presupuesto": 149874199,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 0,
+    "Diputación / Cabildo / Consell": 3,
+    "Comunidad autónoma": 12,
+    "Estado": 13,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 6,
+   "por_sector": {
+    "agricultura": 7,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "industria": 2,
+    "comercio": 1,
+    "hosteleria": 1,
+    "construccion": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [],
+   "mas_dinero": [
+    {
+     "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental, por la que se convocan para el año 2027 las subvenciones destinadas a la mejora de las estructuras de producción de las explotaciones agrarias.",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 100000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952992"
+    },
+    {
+     "titulo": "Orden de 3/11/2026, de AGR, por la que se convocan determinadas subvenciones a la transformación de los productos agrarios, silvícolas y de la alimentación en Castilla y León amparadas por la intervención 6842.2 del PEPAC - Línea J02",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 35000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939373"
+    },
+    {
+     "titulo": "Orden de 2 de noviembre de 2026, de la Consejería de Industria, Universidades, empleo y comercio por la que se convocan subvenciones destinadas a la financiación de costes salariales de trabajadores con discapacidad en los centros especiales de empleo.",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
+     "presupuesto": 8500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939465"
+    },
+    {
+     "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural Y Política Ambiental por la que se convocan para el año 2028 las ayudas por la prestación del servicio de asesoramiento a las explotaciones",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 2000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952098"
+    },
+    {
+     "titulo": "ORDEN de 23 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental por la que se convocan, para el año 2027, ayudas para acciones de formación, información y demostración en el marco del PEPAC 2023/2027",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 1000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951598"
+    }
+   ]
+  },
+  "León": {
+   "provincia": "León",
+   "convocatorias": 37,
+   "estatales": 13,
+   "presupuesto": 151609199,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 0,
+    "Diputación / Cabildo / Consell": 8,
+    "Comunidad autónoma": 12,
+    "Estado": 13,
+    "Otros organismos": 4
+   },
+   "para_cualquier_negocio": 6,
+   "por_sector": {
+    "agricultura": 7,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "industria": 2,
+    "comercio": 1,
+    "hosteleria": 1,
+    "construccion": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [],
+   "mas_dinero": [
+    {
+     "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental, por la que se convocan para el año 2027 las subvenciones destinadas a la mejora de las estructuras de producción de las explotaciones agrarias.",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 100000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952992"
+    },
+    {
+     "titulo": "Orden de 3/11/2026, de AGR, por la que se convocan determinadas subvenciones a la transformación de los productos agrarios, silvícolas y de la alimentación en Castilla y León amparadas por la intervención 6842.2 del PEPAC - Línea J02",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 35000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939373"
+    },
+    {
+     "titulo": "Orden de 2 de noviembre de 2026, de la Consejería de Industria, Universidades, empleo y comercio por la que se convocan subvenciones destinadas a la financiación de costes salariales de trabajadores con discapacidad en los centros especiales de empleo.",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
+     "presupuesto": 8500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939465"
+    },
+    {
+     "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural Y Política Ambiental por la que se convocan para el año 2028 las ayudas por la prestación del servicio de asesoramiento a las explotaciones",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 2000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952098"
+    },
+    {
+     "titulo": "ORDEN de 23 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental por la que se convocan, para el año 2027, ayudas para acciones de formación, información y demostración en el marco del PEPAC 2023/2027",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 1000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951598"
+    }
+   ]
+  },
+  "Palencia": {
+   "provincia": "Palencia",
+   "convocatorias": 30,
+   "estatales": 13,
+   "presupuesto": 151107189,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 0,
+    "Diputación / Cabildo / Consell": 3,
+    "Comunidad autónoma": 12,
+    "Estado": 13,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 7,
+   "por_sector": {
+    "agricultura": 6,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "industria": 2,
+    "comercio": 1,
+    "hosteleria": 1,
+    "construccion": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [],
+   "mas_dinero": [
+    {
+     "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental, por la que se convocan para el año 2027 las subvenciones destinadas a la mejora de las estructuras de producción de las explotaciones agrarias.",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 100000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952992"
+    },
+    {
+     "titulo": "Orden de 3/11/2026, de AGR, por la que se convocan determinadas subvenciones a la transformación de los productos agrarios, silvícolas y de la alimentación en Castilla y León amparadas por la intervención 6842.2 del PEPAC - Línea J02",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 35000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939373"
+    },
+    {
+     "titulo": "Orden de 2 de noviembre de 2026, de la Consejería de Industria, Universidades, empleo y comercio por la que se convocan subvenciones destinadas a la financiación de costes salariales de trabajadores con discapacidad en los centros especiales de empleo.",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
+     "presupuesto": 8500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939465"
+    },
+    {
+     "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural Y Política Ambiental por la que se convocan para el año 2028 las ayudas por la prestación del servicio de asesoramiento a las explotaciones",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 2000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952098"
+    },
+    {
+     "titulo": "CONVOCATORIA 2027 DE AYUDAS A LA INVERSIÓN DESTINADAS AL MANTENIMIENTO DEL TEJIDO INDUSTRIAL Y A PROYECTOS E INVERSIONES EN SECTORES QUE REPRESENTEN OPORTUNIDADES PARA EL DESARROLLO ECONÓMICO DE LA PROVINCIA DE PALENCIA",
+     "organo": "DIPUTACIÓN PROV. DE PALENCIA / DIPUTACIÓN PROVINCIAL DE PALENCIA",
+     "presupuesto": 1282990,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951568"
+    }
+   ]
+  },
+  "Salamanca": {
+   "provincia": "Salamanca",
+   "convocatorias": 30,
+   "estatales": 13,
+   "presupuesto": 149857199,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 1,
+    "Diputación / Cabildo / Consell": 2,
+    "Comunidad autónoma": 12,
+    "Estado": 13,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 6,
+   "por_sector": {
+    "agricultura": 6,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "industria": 2,
+    "comercio": 1,
+    "hosteleria": 1,
+    "construccion": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Salamanca",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental, por la que se convocan para el año 2027 las subvenciones destinadas a la mejora de las estructuras de producción de las explotaciones agrarias.",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 100000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952992"
+    },
+    {
+     "titulo": "Orden de 3/11/2026, de AGR, por la que se convocan determinadas subvenciones a la transformación de los productos agrarios, silvícolas y de la alimentación en Castilla y León amparadas por la intervención 6842.2 del PEPAC - Línea J02",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 35000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939373"
+    },
+    {
+     "titulo": "Orden de 2 de noviembre de 2026, de la Consejería de Industria, Universidades, empleo y comercio por la que se convocan subvenciones destinadas a la financiación de costes salariales de trabajadores con discapacidad en los centros especiales de empleo.",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
+     "presupuesto": 8500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939465"
+    },
+    {
+     "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural Y Política Ambiental por la que se convocan para el año 2028 las ayudas por la prestación del servicio de asesoramiento a las explotaciones",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 2000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952098"
+    },
+    {
+     "titulo": "ORDEN de 23 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental por la que se convocan, para el año 2027, ayudas para acciones de formación, información y demostración en el marco del PEPAC 2023/2027",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 1000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951598"
+    }
+   ]
+  },
+  "Segovia": {
+   "provincia": "Segovia",
+   "convocatorias": 31,
+   "estatales": 13,
+   "presupuesto": 149939199,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 0,
+    "Diputación / Cabildo / Consell": 4,
+    "Comunidad autónoma": 12,
+    "Estado": 13,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 6,
+   "por_sector": {
+    "agricultura": 6,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "comercio": 2,
+    "industria": 2,
+    "hosteleria": 1,
+    "construccion": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [],
+   "mas_dinero": [
+    {
+     "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental, por la que se convocan para el año 2027 las subvenciones destinadas a la mejora de las estructuras de producción de las explotaciones agrarias.",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 100000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952992"
+    },
+    {
+     "titulo": "Orden de 3/11/2026, de AGR, por la que se convocan determinadas subvenciones a la transformación de los productos agrarios, silvícolas y de la alimentación en Castilla y León amparadas por la intervención 6842.2 del PEPAC - Línea J02",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 35000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939373"
+    },
+    {
+     "titulo": "Orden de 2 de noviembre de 2026, de la Consejería de Industria, Universidades, empleo y comercio por la que se convocan subvenciones destinadas a la financiación de costes salariales de trabajadores con discapacidad en los centros especiales de empleo.",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
+     "presupuesto": 8500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939465"
+    },
+    {
+     "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural Y Política Ambiental por la que se convocan para el año 2028 las ayudas por la prestación del servicio de asesoramiento a las explotaciones",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 2000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952098"
+    },
+    {
+     "titulo": "ORDEN de 23 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental por la que se convocan, para el año 2027, ayudas para acciones de formación, información y demostración en el marco del PEPAC 2023/2027",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 1000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951598"
+    }
+   ]
+  },
+  "Soria": {
+   "provincia": "Soria",
+   "convocatorias": 40,
+   "estatales": 13,
+   "presupuesto": 150389199,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 0,
+    "Diputación / Cabildo / Consell": 13,
+    "Comunidad autónoma": 12,
+    "Estado": 13,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 7,
+   "por_sector": {
+    "agricultura": 12,
+    "comercio": 4,
+    "peluqueria_estetica": 4,
+    "bares_restaurantes": 3,
+    "talleres_vehiculos": 3,
+    "hosteleria": 2,
+    "industria": 2,
+    "construccion": 2,
+    "alojamiento": 2,
+    "alimentacion_artesana": 2
+   },
+   "municipios": [],
+   "mas_dinero": [
+    {
+     "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental, por la que se convocan para el año 2027 las subvenciones destinadas a la mejora de las estructuras de producción de las explotaciones agrarias.",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 100000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952992"
+    },
+    {
+     "titulo": "Orden de 3/11/2026, de AGR, por la que se convocan determinadas subvenciones a la transformación de los productos agrarios, silvícolas y de la alimentación en Castilla y León amparadas por la intervención 6842.2 del PEPAC - Línea J02",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 35000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939373"
+    },
+    {
+     "titulo": "Orden de 2 de noviembre de 2026, de la Consejería de Industria, Universidades, empleo y comercio por la que se convocan subvenciones destinadas a la financiación de costes salariales de trabajadores con discapacidad en los centros especiales de empleo.",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
+     "presupuesto": 8500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939465"
+    },
+    {
+     "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural Y Política Ambiental por la que se convocan para el año 2028 las ayudas por la prestación del servicio de asesoramiento a las explotaciones",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 2000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952098"
+    },
+    {
+     "titulo": "ORDEN de 23 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental por la que se convocan, para el año 2027, ayudas para acciones de formación, información y demostración en el marco del PEPAC 2023/2027",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 1000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951598"
+    }
+   ]
+  },
+  "Valladolid": {
+   "provincia": "Valladolid",
+   "convocatorias": 30,
+   "estatales": 13,
+   "presupuesto": 149849999,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 1,
+    "Diputación / Cabildo / Consell": 2,
+    "Comunidad autónoma": 12,
+    "Estado": 13,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 6,
+   "por_sector": {
+    "agricultura": 6,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "industria": 2,
+    "comercio": 1,
+    "hosteleria": 1,
+    "construccion": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Aldeamayor de San Martín",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental, por la que se convocan para el año 2027 las subvenciones destinadas a la mejora de las estructuras de producción de las explotaciones agrarias.",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 100000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952992"
+    },
+    {
+     "titulo": "Orden de 3/11/2026, de AGR, por la que se convocan determinadas subvenciones a la transformación de los productos agrarios, silvícolas y de la alimentación en Castilla y León amparadas por la intervención 6842.2 del PEPAC - Línea J02",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 35000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939373"
+    },
+    {
+     "titulo": "Orden de 2 de noviembre de 2026, de la Consejería de Industria, Universidades, empleo y comercio por la que se convocan subvenciones destinadas a la financiación de costes salariales de trabajadores con discapacidad en los centros especiales de empleo.",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
+     "presupuesto": 8500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939465"
+    },
+    {
+     "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural Y Política Ambiental por la que se convocan para el año 2028 las ayudas por la prestación del servicio de asesoramiento a las explotaciones",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 2000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952098"
+    },
+    {
+     "titulo": "ORDEN de 23 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental por la que se convocan, para el año 2027, ayudas para acciones de formación, información y demostración en el marco del PEPAC 2023/2027",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 1000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951598"
+    }
+   ]
+  },
+  "Zamora": {
+   "provincia": "Zamora",
+   "convocatorias": 29,
+   "estatales": 13,
+   "presupuesto": 149824199,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 0,
+    "Diputación / Cabildo / Consell": 2,
+    "Comunidad autónoma": 12,
+    "Estado": 13,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 6,
+   "por_sector": {
+    "agricultura": 6,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "industria": 2,
+    "comercio": 1,
+    "hosteleria": 1,
+    "construccion": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [],
+   "mas_dinero": [
+    {
+     "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental, por la que se convocan para el año 2027 las subvenciones destinadas a la mejora de las estructuras de producción de las explotaciones agrarias.",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 100000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952992"
+    },
+    {
+     "titulo": "Orden de 3/11/2026, de AGR, por la que se convocan determinadas subvenciones a la transformación de los productos agrarios, silvícolas y de la alimentación en Castilla y León amparadas por la intervención 6842.2 del PEPAC - Línea J02",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 35000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939373"
+    },
+    {
+     "titulo": "Orden de 2 de noviembre de 2026, de la Consejería de Industria, Universidades, empleo y comercio por la que se convocan subvenciones destinadas a la financiación de costes salariales de trabajadores con discapacidad en los centros especiales de empleo.",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE INDUSTRIA, UNIVERSIDADES, EMPLEO Y COMERCIO",
+     "presupuesto": 8500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939465"
+    },
+    {
+     "titulo": "Orden de 30 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural Y Política Ambiental por la que se convocan para el año 2028 las ayudas por la prestación del servicio de asesoramiento a las explotaciones",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 2000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952098"
+    },
+    {
+     "titulo": "ORDEN de 23 de diciembre de 2026, de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental por la que se convocan, para el año 2027, ayudas para acciones de formación, información y demostración en el marco del PEPAC 2023/2027",
+     "organo": "CASTILLA Y LEÓN / CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+     "presupuesto": 1000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951598"
+    }
+   ]
+  },
+  "Albacete": {
+   "provincia": "Albacete",
+   "convocatorias": 62,
+   "estatales": 14,
+   "presupuesto": 77359370,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 1,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 44,
+    "Estado": 14,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 5,
+   "por_sector": {
+    "comercio": 24,
+    "alimentacion_artesana": 8,
+    "agricultura": 7,
+    "peluqueria_estetica": 7,
+    "talleres_vehiculos": 7,
+    "profesionales": 6,
+    "transporte": 4,
+    "transporte_autonomo": 4,
+    "industria": 3,
+    "construccion": 3,
+    "hosteleria": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Albacete",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Reconocimiento del derecho a préstamos garantizados por el Instrumento Financiero de Gestión Centralizada de Castilla-La Mancha en el marco de las intervenciones 6841.2 y 6842.2 del Plan Estratégico de la PAC 2023-2027.",
+     "organo": "CASTILLA-LA MANCHA / VICECONSEJERÍA DE LA POLÍTICA AGRARIA COMÚN Y POLÍTICA AGROAMBIENTAL",
+     "presupuesto": 21491076,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947379"
+    },
+    {
+     "titulo": "Resolución por la que se aprueba la convocatoria pública de concesión de subvenciones para la realización de acciones de formación profesional en el ámbito laboral, dirigidas a personas trabajadoras ocupadas (Modalidad I), para la anualidad 2026",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+     "presupuesto": 10911000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/938248"
+    },
+    {
+     "titulo": "Resolución por la que se aprueba la convocatoria para realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 1 Dual Verde, Línea 3 Nuevas oportunidades, Línea 4 Nuevo Crea, y Línea 6 Oficios, año 2026. R.2023/2831",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+     "presupuesto": 7600017,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/932800"
+    },
+    {
+     "titulo": "Resolución de 17/12/2026, de la Dirección General de Empleo, por la que se publican los créditos disponibles en el ejercicio 2027, para la concesión de las subvenciones previstas en el Decreto 41/2026, de 21 de julio.",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL DE EMPLEO",
+     "presupuesto": 5375000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950178"
+    },
+    {
+     "titulo": "Resolución 16/12/2026 por la que se aprueba la convocatoria pública 2027 de concesión de subvenciones para la realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 5 Sectorial. No ayuda de estado.",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+     "presupuesto": 4155201,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949315"
+    }
+   ]
+  },
+  "Ciudad Real": {
+   "provincia": "Ciudad Real",
+   "convocatorias": 61,
+   "estatales": 14,
+   "presupuesto": 72812370,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 1,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 43,
+    "Estado": 14,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "comercio": 25,
+    "alimentacion_artesana": 8,
+    "peluqueria_estetica": 7,
+    "talleres_vehiculos": 7,
+    "agricultura": 6,
+    "profesionales": 6,
+    "transporte": 4,
+    "transporte_autonomo": 4,
+    "industria": 3,
+    "construccion": 3,
+    "hosteleria": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Puertollano",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Reconocimiento del derecho a préstamos garantizados por el Instrumento Financiero de Gestión Centralizada de Castilla-La Mancha en el marco de las intervenciones 6841.2 y 6842.2 del Plan Estratégico de la PAC 2023-2027.",
+     "organo": "CASTILLA-LA MANCHA / VICECONSEJERÍA DE LA POLÍTICA AGRARIA COMÚN Y POLÍTICA AGROAMBIENTAL",
+     "presupuesto": 21491076,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947379"
+    },
+    {
+     "titulo": "Resolución por la que se aprueba la convocatoria pública de concesión de subvenciones para la realización de acciones de formación profesional en el ámbito laboral, dirigidas a personas trabajadoras ocupadas (Modalidad I), para la anualidad 2026",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+     "presupuesto": 10911000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/938248"
+    },
+    {
+     "titulo": "Resolución por la que se aprueba la convocatoria para realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 1 Dual Verde, Línea 3 Nuevas oportunidades, Línea 4 Nuevo Crea, y Línea 6 Oficios, año 2026. R.2023/2831",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+     "presupuesto": 7600017,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/932800"
+    },
+    {
+     "titulo": "Resolución de 17/12/2026, de la Dirección General de Empleo, por la que se publican los créditos disponibles en el ejercicio 2027, para la concesión de las subvenciones previstas en el Decreto 41/2026, de 21 de julio.",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL DE EMPLEO",
+     "presupuesto": 5375000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950178"
+    },
+    {
+     "titulo": "Resolución 16/12/2026 por la que se aprueba la convocatoria pública 2027 de concesión de subvenciones para la realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 5 Sectorial. No ayuda de estado.",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+     "presupuesto": 4155201,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949315"
+    }
+   ]
+  },
+  "Cuenca": {
+   "provincia": "Cuenca",
+   "convocatorias": 61,
+   "estatales": 14,
+   "presupuesto": 76809370,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 0,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 44,
+    "Estado": 14,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "comercio": 24,
+    "alimentacion_artesana": 8,
+    "agricultura": 7,
+    "peluqueria_estetica": 7,
+    "talleres_vehiculos": 7,
+    "profesionales": 6,
+    "transporte": 4,
+    "transporte_autonomo": 4,
+    "industria": 3,
+    "construccion": 3,
+    "hosteleria": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1
+   },
+   "municipios": [],
+   "mas_dinero": [
+    {
+     "titulo": "Reconocimiento del derecho a préstamos garantizados por el Instrumento Financiero de Gestión Centralizada de Castilla-La Mancha en el marco de las intervenciones 6841.2 y 6842.2 del Plan Estratégico de la PAC 2023-2027.",
+     "organo": "CASTILLA-LA MANCHA / VICECONSEJERÍA DE LA POLÍTICA AGRARIA COMÚN Y POLÍTICA AGROAMBIENTAL",
+     "presupuesto": 21491076,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947379"
+    },
+    {
+     "titulo": "Resolución por la que se aprueba la convocatoria pública de concesión de subvenciones para la realización de acciones de formación profesional en el ámbito laboral, dirigidas a personas trabajadoras ocupadas (Modalidad I), para la anualidad 2026",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+     "presupuesto": 10911000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/938248"
+    },
+    {
+     "titulo": "Resolución por la que se aprueba la convocatoria para realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 1 Dual Verde, Línea 3 Nuevas oportunidades, Línea 4 Nuevo Crea, y Línea 6 Oficios, año 2026. R.2023/2831",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+     "presupuesto": 7600017,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/932800"
+    },
+    {
+     "titulo": "Resolución de 17/12/2026, de la Dirección General de Empleo, por la que se publican los créditos disponibles en el ejercicio 2027, para la concesión de las subvenciones previstas en el Decreto 41/2026, de 21 de julio.",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL DE EMPLEO",
+     "presupuesto": 5375000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950178"
+    },
+    {
+     "titulo": "Resolución 16/12/2026 por la que se aprueba la convocatoria pública 2027 de concesión de subvenciones para la realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 5 Sectorial. No ayuda de estado.",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+     "presupuesto": 4155201,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949315"
+    }
+   ]
+  },
+  "Guadalajara": {
+   "provincia": "Guadalajara",
+   "convocatorias": 65,
+   "estatales": 14,
+   "presupuesto": 72985189,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 5,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 43,
+    "Estado": 14,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "comercio": 25,
+    "alimentacion_artesana": 8,
+    "profesionales": 7,
+    "peluqueria_estetica": 7,
+    "talleres_vehiculos": 7,
+    "agricultura": 6,
+    "transporte": 5,
+    "transporte_autonomo": 5,
+    "construccion": 4,
+    "industria": 3,
+    "hosteleria": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Guadalajara",
+     "convocatorias": 3
+    },
+    {
+     "nombre": "Cabanillas del Campo",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Zorita de los Canes",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Reconocimiento del derecho a préstamos garantizados por el Instrumento Financiero de Gestión Centralizada de Castilla-La Mancha en el marco de las intervenciones 6841.2 y 6842.2 del Plan Estratégico de la PAC 2023-2027.",
+     "organo": "CASTILLA-LA MANCHA / VICECONSEJERÍA DE LA POLÍTICA AGRARIA COMÚN Y POLÍTICA AGROAMBIENTAL",
+     "presupuesto": 21491076,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947379"
+    },
+    {
+     "titulo": "Resolución por la que se aprueba la convocatoria pública de concesión de subvenciones para la realización de acciones de formación profesional en el ámbito laboral, dirigidas a personas trabajadoras ocupadas (Modalidad I), para la anualidad 2026",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+     "presupuesto": 10911000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/938248"
+    },
+    {
+     "titulo": "Resolución por la que se aprueba la convocatoria para realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 1 Dual Verde, Línea 3 Nuevas oportunidades, Línea 4 Nuevo Crea, y Línea 6 Oficios, año 2026. R.2023/2831",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+     "presupuesto": 7600017,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/932800"
+    },
+    {
+     "titulo": "Resolución de 17/12/2026, de la Dirección General de Empleo, por la que se publican los créditos disponibles en el ejercicio 2027, para la concesión de las subvenciones previstas en el Decreto 41/2026, de 21 de julio.",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL DE EMPLEO",
+     "presupuesto": 5375000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950178"
+    },
+    {
+     "titulo": "Resolución 16/12/2026 por la que se aprueba la convocatoria pública 2027 de concesión de subvenciones para la realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 5 Sectorial. No ayuda de estado.",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+     "presupuesto": 4155201,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949315"
+    }
+   ]
+  },
+  "Toledo": {
+   "provincia": "Toledo",
+   "convocatorias": 61,
+   "estatales": 14,
+   "presupuesto": 72859370,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 1,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 43,
+    "Estado": 14,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "comercio": 24,
+    "peluqueria_estetica": 8,
+    "talleres_vehiculos": 8,
+    "alimentacion_artesana": 8,
+    "agricultura": 6,
+    "profesionales": 6,
+    "transporte": 4,
+    "transporte_autonomo": 4,
+    "industria": 3,
+    "construccion": 3,
+    "hosteleria": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Talavera de la Reina",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Reconocimiento del derecho a préstamos garantizados por el Instrumento Financiero de Gestión Centralizada de Castilla-La Mancha en el marco de las intervenciones 6841.2 y 6842.2 del Plan Estratégico de la PAC 2023-2027.",
+     "organo": "CASTILLA-LA MANCHA / VICECONSEJERÍA DE LA POLÍTICA AGRARIA COMÚN Y POLÍTICA AGROAMBIENTAL",
+     "presupuesto": 21491076,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947379"
+    },
+    {
+     "titulo": "Resolución por la que se aprueba la convocatoria pública de concesión de subvenciones para la realización de acciones de formación profesional en el ámbito laboral, dirigidas a personas trabajadoras ocupadas (Modalidad I), para la anualidad 2026",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+     "presupuesto": 10911000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/938248"
+    },
+    {
+     "titulo": "Resolución por la que se aprueba la convocatoria para realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 1 Dual Verde, Línea 3 Nuevas oportunidades, Línea 4 Nuevo Crea, y Línea 6 Oficios, año 2026. R.2023/2831",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+     "presupuesto": 7600017,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/932800"
+    },
+    {
+     "titulo": "Resolución de 17/12/2026, de la Dirección General de Empleo, por la que se publican los créditos disponibles en el ejercicio 2027, para la concesión de las subvenciones previstas en el Decreto 41/2026, de 21 de julio.",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL DE EMPLEO",
+     "presupuesto": 5375000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950178"
+    },
+    {
+     "titulo": "Resolución 16/12/2026 por la que se aprueba la convocatoria pública 2027 de concesión de subvenciones para la realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 5 Sectorial. No ayuda de estado.",
+     "organo": "CASTILLA-LA MANCHA / DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+     "presupuesto": 4155201,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949315"
+    }
+   ]
+  },
+  "Badajoz": {
+   "provincia": "Badajoz",
+   "convocatorias": 44,
+   "estatales": 13,
+   "presupuesto": 54986378,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 1,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 26,
+    "Estado": 13,
+    "Otros organismos": 3
+   },
+   "para_cualquier_negocio": 12,
+   "por_sector": {
+    "comercio": 7,
+    "industria": 7,
+    "agricultura": 5,
+    "profesionales": 4,
+    "hosteleria": 3,
+    "bares_restaurantes": 3,
+    "alojamiento": 3,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "construccion": 2,
+    "transporte": 1,
+    "transporte_autonomo": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Villanueva de la Serena",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Subv 2027 a empresas por la contratación indefinida de trabajadores/as, con financiación de fondos de la Comunidad Autónoma y del Estado, acogidas el Reglamento de minimis 2023/2831, s/ Resolución de 26 de noviembre de 2026 que las convoca",
+     "organo": "EXTREMADURA / SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE)",
+     "presupuesto": 26800000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949746"
+    },
+    {
+     "titulo": "Subv 2027, acogida el Reglamento de mínimis 2023/2831, a empresas privadas para la contratación de personas participantes en los proyectos del Programa de Formación y Empleo ESCALA, Línea II, según Resolución de 3 de diciembre de 2026",
+     "organo": "EXTREMADURA / SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE)",
+     "presupuesto": 8375000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951570"
+    },
+    {
+     "titulo": "Ayudas 2026/2027, del Programa I y financiadas por Fondo Social Europeo Plus, a personas desempleadas que se hayan establecido como trabajadores autónomos, según Resol. de 28 de septiembre de 2026 que las convoca",
+     "organo": "EXTREMADURA / SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE)",
+     "presupuesto": 5000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/933299"
+    },
+    {
+     "titulo": "Ayudas 2026/2027 mejora capacidades avanzadas pymes comerciales, según convocatoria efectuada por Resolución de 27 de noviembre de 2026",
+     "organo": "EXTREMADURA / DIRECCIÓN GENERAL DE INTELIGENCIA COMPETITIVA Y COMERCIO",
+     "presupuesto": 3000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949779"
+    },
+    {
+     "titulo": "Ayudas 2026 Programa GoToMarket a PYMES para el desarrollo y lanzamiento a los mercados de nuevos productos según Resolución de 5 de noviembre de 2026 que las convoca.",
+     "organo": "EXTREMADURA / SECRETARÍA GENERAL DE ECONOMÍA, EMPRESA Y COMERCIO",
+     "presupuesto": 2500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942302"
+    }
+   ]
+  },
+  "Cáceres": {
+   "provincia": "Cáceres",
+   "convocatorias": 46,
+   "estatales": 13,
+   "presupuesto": 55586378,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 1,
+    "Diputación / Cabildo / Consell": 3,
+    "Comunidad autónoma": 26,
+    "Estado": 13,
+    "Otros organismos": 3
+   },
+   "para_cualquier_negocio": 13,
+   "por_sector": {
+    "industria": 8,
+    "comercio": 7,
+    "profesionales": 5,
+    "agricultura": 4,
+    "hosteleria": 3,
+    "bares_restaurantes": 3,
+    "alojamiento": 3,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "construccion": 2,
+    "transporte": 1,
+    "transporte_autonomo": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Saucedilla",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Subv 2027 a empresas por la contratación indefinida de trabajadores/as, con financiación de fondos de la Comunidad Autónoma y del Estado, acogidas el Reglamento de minimis 2023/2831, s/ Resolución de 26 de noviembre de 2026 que las convoca",
+     "organo": "EXTREMADURA / SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE)",
+     "presupuesto": 26800000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949746"
+    },
+    {
+     "titulo": "Subv 2027, acogida el Reglamento de mínimis 2023/2831, a empresas privadas para la contratación de personas participantes en los proyectos del Programa de Formación y Empleo ESCALA, Línea II, según Resolución de 3 de diciembre de 2026",
+     "organo": "EXTREMADURA / SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE)",
+     "presupuesto": 8375000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951570"
+    },
+    {
+     "titulo": "Ayudas 2026/2027, del Programa I y financiadas por Fondo Social Europeo Plus, a personas desempleadas que se hayan establecido como trabajadores autónomos, según Resol. de 28 de septiembre de 2026 que las convoca",
+     "organo": "EXTREMADURA / SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE)",
+     "presupuesto": 5000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/933299"
+    },
+    {
+     "titulo": "Ayudas 2026/2027 mejora capacidades avanzadas pymes comerciales, según convocatoria efectuada por Resolución de 27 de noviembre de 2026",
+     "organo": "EXTREMADURA / DIRECCIÓN GENERAL DE INTELIGENCIA COMPETITIVA Y COMERCIO",
+     "presupuesto": 3000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949779"
+    },
+    {
+     "titulo": "Ayudas 2026 Programa GoToMarket a PYMES para el desarrollo y lanzamiento a los mercados de nuevos productos según Resolución de 5 de noviembre de 2026 que las convoca.",
+     "organo": "EXTREMADURA / SECRETARÍA GENERAL DE ECONOMÍA, EMPRESA Y COMERCIO",
+     "presupuesto": 2500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942302"
+    }
+   ]
+  },
+  "Barcelona": {
+   "provincia": "Barcelona",
+   "convocatorias": 109,
+   "estatales": 13,
+   "presupuesto": 311679763,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 41,
+    "Diputación / Cabildo / Consell": 5,
+    "Comunidad autónoma": 48,
+    "Estado": 13,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "agricultura": 19,
+    "peluqueria_estetica": 11,
+    "talleres_vehiculos": 10,
+    "comercio": 5,
+    "hosteleria": 3,
+    "construccion": 3,
+    "industria": 2,
+    "bares_restaurantes": 2,
+    "transporte": 1,
+    "profesionales": 1,
+    "alojamiento": 1,
+    "transporte_autonomo": 1,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Orís",
+     "convocatorias": 11
+    },
+    {
+     "nombre": "Barcelona",
+     "convocatorias": 2
+    },
+    {
+     "nombre": "Sant Quirze del Vallès",
+     "convocatorias": 2
+    },
+    {
+     "nombre": "Santa Perpètua de Mogoda",
+     "convocatorias": 2
+    },
+    {
+     "nombre": "Sant Pere de Ribes",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Subvenciones para el apoyo a la ocupación de personas trabajadoras con discapacidad en centros especiales de empleo (L1- Apoyo salarial a personas con discapacidad contratadas en centros especiales de empleo), para el año 2027 (CETS) -L1 (anticipada)",
+     "organo": "CATALUÑA / DEPARTAMENT D'EMPRESA I TREBALL  ",
+     "presupuesto": 44000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949868"
+    },
+    {
+     "titulo": "Subvenciones para proyectos de inversiones productivas a Cataluña 2027 (anticipada)",
+     "organo": "CATALUÑA / DEPARTAMENT D'EMPRESA I TREBALL  ",
+     "presupuesto": 37628660,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937289"
+    },
+    {
+     "titulo": "Subvenciones destinadas a las acciones de acompañamiento especialitzado y de apoyo sociolaboral de los trabajadores y trabajadoras con discapacitad de los centros especiales de trabajo (Equipos multidisciplinares de soporte - EMS) para el año 2027",
+     "organo": "CATALUÑA / DEPARTAMENT D'EMPRESA I TREBALL  ",
+     "presupuesto": 24000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948813"
+    },
+    {
+     "titulo": "Ayudas Joan Oró para la contratación de personal investigador predoctoral en formación (FI) para el año 2027",
+     "organo": "CATALUÑA / AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+     "presupuesto": 23127237,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/943723"
+    },
+    {
+     "titulo": "Resolución EMT/ /, de de , por la que se aprueba la convocatoria anticipada de subvenciones para el año 2027 en relación con las actuaciones del programa de la Línea 2. Entidades contratantes del Programa Integral Plus para la inserción de personas",
+     "organo": "CATALUÑA / SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+     "presupuesto": 21000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949134"
+    }
+   ]
+  },
+  "Girona": {
+   "provincia": "Girona",
+   "convocatorias": 89,
+   "estatales": 13,
+   "presupuesto": 310621479,
+   "sin_presupuesto": 1,
+   "por_ambito": {
+    "Ayuntamiento": 5,
+    "Diputación / Cabildo / Consell": 22,
+    "Comunidad autónoma": 48,
+    "Estado": 13,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "agricultura": 21,
+    "peluqueria_estetica": 7,
+    "talleres_vehiculos": 7,
+    "comercio": 4,
+    "construccion": 4,
+    "hosteleria": 3,
+    "bares_restaurantes": 3,
+    "alojamiento": 3,
+    "industria": 2,
+    "profesionales": 2,
+    "transporte": 1,
+    "transporte_autonomo": 1,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Castelló D'Empúries",
+     "convocatorias": 2
+    },
+    {
+     "nombre": "Girona",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Figueres",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Vallfogona de Ripollès",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Subvenciones para el apoyo a la ocupación de personas trabajadoras con discapacidad en centros especiales de empleo (L1- Apoyo salarial a personas con discapacidad contratadas en centros especiales de empleo), para el año 2027 (CETS) -L1 (anticipada)",
+     "organo": "CATALUÑA / DEPARTAMENT D'EMPRESA I TREBALL  ",
+     "presupuesto": 44000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949868"
+    },
+    {
+     "titulo": "Subvenciones para proyectos de inversiones productivas a Cataluña 2027 (anticipada)",
+     "organo": "CATALUÑA / DEPARTAMENT D'EMPRESA I TREBALL  ",
+     "presupuesto": 37628660,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937289"
+    },
+    {
+     "titulo": "Subvenciones destinadas a las acciones de acompañamiento especialitzado y de apoyo sociolaboral de los trabajadores y trabajadoras con discapacitad de los centros especiales de trabajo (Equipos multidisciplinares de soporte - EMS) para el año 2027",
+     "organo": "CATALUÑA / DEPARTAMENT D'EMPRESA I TREBALL  ",
+     "presupuesto": 24000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948813"
+    },
+    {
+     "titulo": "Ayudas Joan Oró para la contratación de personal investigador predoctoral en formación (FI) para el año 2027",
+     "organo": "CATALUÑA / AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+     "presupuesto": 23127237,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/943723"
+    },
+    {
+     "titulo": "Resolución EMT/ /, de de , por la que se aprueba la convocatoria anticipada de subvenciones para el año 2027 en relación con las actuaciones del programa de la Línea 2. Entidades contratantes del Programa Integral Plus para la inserción de personas",
+     "organo": "CATALUÑA / SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+     "presupuesto": 21000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949134"
+    }
+   ]
+  },
+  "Lleida": {
+   "provincia": "Lleida",
+   "convocatorias": 76,
+   "estatales": 13,
+   "presupuesto": 312062679,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 3,
+    "Diputación / Cabildo / Consell": 7,
+    "Comunidad autónoma": 52,
+    "Estado": 13,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 8,
+   "por_sector": {
+    "agricultura": 20,
+    "peluqueria_estetica": 5,
+    "talleres_vehiculos": 5,
+    "comercio": 4,
+    "construccion": 3,
+    "transporte": 2,
+    "industria": 2,
+    "transporte_autonomo": 2,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Les Borges Blanques",
+     "convocatorias": 2
+    },
+    {
+     "nombre": "Lleida",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Subvenciones para el apoyo a la ocupación de personas trabajadoras con discapacidad en centros especiales de empleo (L1- Apoyo salarial a personas con discapacidad contratadas en centros especiales de empleo), para el año 2027 (CETS) -L1 (anticipada)",
+     "organo": "CATALUÑA / DEPARTAMENT D'EMPRESA I TREBALL  ",
+     "presupuesto": 44000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949868"
+    },
+    {
+     "titulo": "Subvenciones para proyectos de inversiones productivas a Cataluña 2027 (anticipada)",
+     "organo": "CATALUÑA / DEPARTAMENT D'EMPRESA I TREBALL  ",
+     "presupuesto": 37628660,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937289"
+    },
+    {
+     "titulo": "Subvenciones destinadas a las acciones de acompañamiento especialitzado y de apoyo sociolaboral de los trabajadores y trabajadoras con discapacitad de los centros especiales de trabajo (Equipos multidisciplinares de soporte - EMS) para el año 2027",
+     "organo": "CATALUÑA / DEPARTAMENT D'EMPRESA I TREBALL  ",
+     "presupuesto": 24000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948813"
+    },
+    {
+     "titulo": "Ayudas Joan Oró para la contratación de personal investigador predoctoral en formación (FI) para el año 2027",
+     "organo": "CATALUÑA / AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+     "presupuesto": 23127237,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/943723"
+    },
+    {
+     "titulo": "Resolución EMT/ /, de de , por la que se aprueba la convocatoria anticipada de subvenciones para el año 2027 en relación con las actuaciones del programa de la Línea 2. Entidades contratantes del Programa Integral Plus para la inserción de personas",
+     "organo": "CATALUÑA / SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+     "presupuesto": 21000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949134"
+    }
+   ]
+  },
+  "Tarragona": {
+   "provincia": "Tarragona",
+   "convocatorias": 84,
+   "estatales": 13,
+   "presupuesto": 308935972,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 15,
+    "Diputación / Cabildo / Consell": 3,
+    "Comunidad autónoma": 52,
+    "Estado": 13,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 13,
+   "por_sector": {
+    "agricultura": 21,
+    "comercio": 8,
+    "peluqueria_estetica": 5,
+    "construccion": 4,
+    "talleres_vehiculos": 4,
+    "hosteleria": 2,
+    "industria": 2,
+    "bares_restaurantes": 2,
+    "alojamiento": 2,
+    "profesionales": 1,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Vandellòs i L'Hospitalet de L'Infant",
+     "convocatorias": 5
+    },
+    {
+     "nombre": "La Sénia",
+     "convocatorias": 2
+    },
+    {
+     "nombre": "Reus",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Ulldecona",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Amposta",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Subvenciones para el apoyo a la ocupación de personas trabajadoras con discapacidad en centros especiales de empleo (L1- Apoyo salarial a personas con discapacidad contratadas en centros especiales de empleo), para el año 2027 (CETS) -L1 (anticipada)",
+     "organo": "CATALUÑA / DEPARTAMENT D'EMPRESA I TREBALL  ",
+     "presupuesto": 44000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949868"
+    },
+    {
+     "titulo": "Subvenciones para proyectos de inversiones productivas a Cataluña 2027 (anticipada)",
+     "organo": "CATALUÑA / DEPARTAMENT D'EMPRESA I TREBALL  ",
+     "presupuesto": 37628660,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937289"
+    },
+    {
+     "titulo": "Subvenciones destinadas a las acciones de acompañamiento especialitzado y de apoyo sociolaboral de los trabajadores y trabajadoras con discapacitad de los centros especiales de trabajo (Equipos multidisciplinares de soporte - EMS) para el año 2027",
+     "organo": "CATALUÑA / DEPARTAMENT D'EMPRESA I TREBALL  ",
+     "presupuesto": 24000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948813"
+    },
+    {
+     "titulo": "Ayudas Joan Oró para la contratación de personal investigador predoctoral en formación (FI) para el año 2027",
+     "organo": "CATALUÑA / AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+     "presupuesto": 23127237,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/943723"
+    },
+    {
+     "titulo": "Resolución EMT/ /, de de , por la que se aprueba la convocatoria anticipada de subvenciones para el año 2027 en relación con las actuaciones del programa de la Línea 2. Entidades contratantes del Programa Integral Plus para la inserción de personas",
+     "organo": "CATALUÑA / SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+     "presupuesto": 21000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949134"
+    }
+   ]
+  },
+  "Alicante": {
+   "provincia": "Alicante",
+   "convocatorias": 67,
+   "estatales": 13,
+   "presupuesto": 107603774,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 28,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 23,
+    "Estado": 13,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 6,
+   "por_sector": {
+    "comercio": 21,
+    "peluqueria_estetica": 13,
+    "hosteleria": 12,
+    "agricultura": 12,
+    "bares_restaurantes": 12,
+    "alojamiento": 12,
+    "talleres_vehiculos": 12,
+    "transporte": 3,
+    "construccion": 3,
+    "transporte_autonomo": 3,
+    "industria": 2,
+    "profesionales": 2
+   },
+   "municipios": [
+    {
+     "nombre": "Agost",
+     "convocatorias": 2
+    },
+    {
+     "nombre": "Torrevieja",
+     "convocatorias": 2
+    },
+    {
+     "nombre": "Busot",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Beniarbeig",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Agres",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "RESOLUCIÓN de 15 de diciembre de 2026, de la directora general de Producción Agrícola y Ganadera, por la que se establece la convocatoria anticipada, para el Plan 2027, de las ayudas de la Comunitat Valenciana destinadas a la suscripción de seguros agrari",
+     "organo": "COMUNITAT VALENCIANA / SECRETARÍA AUTONÓMICA DE AGRICULTURA, AGUA, GANADERÍA Y PESCA",
+     "presupuesto": 24710000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950064"
+    },
+    {
+     "titulo": "RESOLUCIÓN de 22 de octubre de 2026, de la Presidencia del IVACE, por la que se convocan ayudas para actuaciones de eficiencia energética en edificios existentes del sector terciario (PREE Terciario)",
+     "organo": "COMUNITAT VALENCIANA / INSTITUTO VALENCIANO DE COMPETITIVIDAD EMPRESARIAL (IVACE)",
+     "presupuesto": 22319310,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940380"
+    },
+    {
+     "titulo": "Convocatoria para el otorgamiento de PRÉSTAMOS BONIFICADOS IVF PARA LA RECUPERACIÓN Y REACTIVACIÓN DE LAS ZONAS AFECTADAS POR LOS INCENDIOS FORESTALES DE 2026.MINIMIS",
+     "organo": "COMUNITAT VALENCIANA / INSTITUT VALENCIÀ DE FINANCES",
+     "presupuesto": 12000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/935897"
+    },
+    {
+     "titulo": "Resolución de 22 de diciembre de 2026, de la Presidencia del IVACE, por la que se convoca la concesión de subvenciones a empresas para proyectos de I+D para el ejercicio 2027, con financiación de la U. E. a través del FEDER.",
+     "organo": "COMUNITAT VALENCIANA / INSTITUTO VALENCIANO DE COMPETITIVIDAD EMPRESARIAL (IVACE)",
+     "presupuesto": 10000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951241"
+    },
+    {
+     "titulo": "Resolución de 25 de noviembre de 2026, de la Dirección General de Producción Agrícola y Ganadera por la que se convocan de forma anticipada para el ejercicio 2027 ayudas a la mejora de la competitividad y sostenibilidad explotaciones ganaderas de la CV",
+     "organo": "COMUNITAT VALENCIANA / SECRETARÍA AUTONÓMICA DE AGRICULTURA, GANADERÍA Y PESCA",
+     "presupuesto": 6300000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946051"
+    }
+   ]
+  },
+  "Castellón": {
+   "provincia": "Castellón",
+   "convocatorias": 46,
+   "estatales": 13,
+   "presupuesto": 111755579,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 2,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 25,
+    "Estado": 13,
+    "Otros organismos": 5
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "agricultura": 9,
+    "comercio": 4,
+    "construccion": 4,
+    "peluqueria_estetica": 4,
+    "talleres_vehiculos": 4,
+    "transporte": 2,
+    "industria": 2,
+    "transporte_autonomo": 2,
+    "hosteleria": 1,
+    "profesionales": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Alcalà de Xivert",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Segorbe",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "RESOLUCIÓN de 15 de diciembre de 2026, de la directora general de Producción Agrícola y Ganadera, por la que se establece la convocatoria anticipada, para el Plan 2027, de las ayudas de la Comunitat Valenciana destinadas a la suscripción de seguros agrari",
+     "organo": "COMUNITAT VALENCIANA / SECRETARÍA AUTONÓMICA DE AGRICULTURA, AGUA, GANADERÍA Y PESCA",
+     "presupuesto": 24710000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950064"
+    },
+    {
+     "titulo": "RESOLUCIÓN de 22 de octubre de 2026, de la Presidencia del IVACE, por la que se convocan ayudas para actuaciones de eficiencia energética en edificios existentes del sector terciario (PREE Terciario)",
+     "organo": "COMUNITAT VALENCIANA / INSTITUTO VALENCIANO DE COMPETITIVIDAD EMPRESARIAL (IVACE)",
+     "presupuesto": 22319310,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940380"
+    },
+    {
+     "titulo": "Convocatoria para el otorgamiento de PRÉSTAMOS BONIFICADOS IVF PARA LA RECUPERACIÓN Y REACTIVACIÓN DE LAS ZONAS AFECTADAS POR LOS INCENDIOS FORESTALES DE 2026.MINIMIS",
+     "organo": "COMUNITAT VALENCIANA / INSTITUT VALENCIÀ DE FINANCES",
+     "presupuesto": 12000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/935897"
+    },
+    {
+     "titulo": "Resolución de 22 de diciembre de 2026, de la Presidencia del IVACE, por la que se convoca la concesión de subvenciones a empresas para proyectos de I+D para el ejercicio 2027, con financiación de la U. E. a través del FEDER.",
+     "organo": "COMUNITAT VALENCIANA / INSTITUTO VALENCIANO DE COMPETITIVIDAD EMPRESARIAL (IVACE)",
+     "presupuesto": 10000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951241"
+    },
+    {
+     "titulo": "Resolución de 25 de noviembre de 2026, de la Dirección General de Producción Agrícola y Ganadera por la que se convocan de forma anticipada para el ejercicio 2027 ayudas a la mejora de la competitividad y sostenibilidad explotaciones ganaderas de la CV",
+     "organo": "COMUNITAT VALENCIANA / SECRETARÍA AUTONÓMICA DE AGRICULTURA, GANADERÍA Y PESCA",
+     "presupuesto": 6300000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946051"
+    }
+   ]
+  },
+  "Valencia": {
+   "provincia": "Valencia",
+   "convocatorias": 58,
+   "estatales": 13,
+   "presupuesto": 111568570,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 15,
+    "Diputación / Cabildo / Consell": 2,
+    "Comunidad autónoma": 25,
+    "Estado": 13,
+    "Otros organismos": 3
+   },
+   "para_cualquier_negocio": 5,
+   "por_sector": {
+    "agricultura": 11,
+    "comercio": 9,
+    "peluqueria_estetica": 9,
+    "talleres_vehiculos": 9,
+    "construccion": 6,
+    "hosteleria": 4,
+    "bares_restaurantes": 4,
+    "alojamiento": 4,
+    "transporte": 1,
+    "industria": 1,
+    "transporte_autonomo": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Sedaví",
+     "convocatorias": 3
+    },
+    {
+     "nombre": "Torrent",
+     "convocatorias": 3
+    },
+    {
+     "nombre": "Alboraia/Alboraya",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Ontinyent",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Alginet",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "RESOLUCIÓN de 15 de diciembre de 2026, de la directora general de Producción Agrícola y Ganadera, por la que se establece la convocatoria anticipada, para el Plan 2027, de las ayudas de la Comunitat Valenciana destinadas a la suscripción de seguros agrari",
+     "organo": "COMUNITAT VALENCIANA / SECRETARÍA AUTONÓMICA DE AGRICULTURA, AGUA, GANADERÍA Y PESCA",
+     "presupuesto": 24710000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950064"
+    },
+    {
+     "titulo": "RESOLUCIÓN de 22 de octubre de 2026, de la Presidencia del IVACE, por la que se convocan ayudas para actuaciones de eficiencia energética en edificios existentes del sector terciario (PREE Terciario)",
+     "organo": "COMUNITAT VALENCIANA / INSTITUTO VALENCIANO DE COMPETITIVIDAD EMPRESARIAL (IVACE)",
+     "presupuesto": 22319310,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940380"
+    },
+    {
+     "titulo": "Convocatoria para el otorgamiento de PRÉSTAMOS BONIFICADOS IVF PARA LA RECUPERACIÓN Y REACTIVACIÓN DE LAS ZONAS AFECTADAS POR LOS INCENDIOS FORESTALES DE 2026.MINIMIS",
+     "organo": "COMUNITAT VALENCIANA / INSTITUT VALENCIÀ DE FINANCES",
+     "presupuesto": 12000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/935897"
+    },
+    {
+     "titulo": "Resolución de 22 de diciembre de 2026, de la Presidencia del IVACE, por la que se convoca la concesión de subvenciones a empresas para proyectos de I+D para el ejercicio 2027, con financiación de la U. E. a través del FEDER.",
+     "organo": "COMUNITAT VALENCIANA / INSTITUTO VALENCIANO DE COMPETITIVIDAD EMPRESARIAL (IVACE)",
+     "presupuesto": 10000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951241"
+    },
+    {
+     "titulo": "Resolución de 25 de noviembre de 2026, de la Dirección General de Producción Agrícola y Ganadera por la que se convocan de forma anticipada para el ejercicio 2027 ayudas a la mejora de la competitividad y sostenibilidad explotaciones ganaderas de la CV",
+     "organo": "COMUNITAT VALENCIANA / SECRETARÍA AUTONÓMICA DE AGRICULTURA, GANADERÍA Y PESCA",
+     "presupuesto": 6300000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946051"
+    }
+   ]
+  },
+  "Ibiza y Formentera": {
+   "provincia": "Ibiza y Formentera",
+   "convocatorias": 42,
+   "estatales": 13,
+   "presupuesto": 24892135,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 1,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 26,
+    "Estado": 13,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 2,
+   "por_sector": {
+    "agricultura": 14,
+    "peluqueria_estetica": 7,
+    "talleres_vehiculos": 7,
+    "industria": 3,
+    "transporte": 2,
+    "transporte_autonomo": 2,
+    "construccion": 1,
+    "profesionales": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Formentera",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "AYUDAS DESTINADAS A PROMOVER MODERNIZACIÓN DE LA ESTRUCTURA PRODUCTIVA Y DIGITAL DE LA ACTIVIDAD INDUSTRIAL 2027",
+     "organo": "ILLES BALEARS / DIRECCIÓN GENERAL DE POLÍTICA INDUSTRIAL",
+     "presupuesto": 4000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948708"
+    },
+    {
+     "titulo": "Ayudas de minimis, para el año 2026, para compensar el incremento del precio de los piensos en las explotaciones ganaderas de las Islas Baleares derivado de la guerra en Oriente Medio",
+     "organo": "ILLES BALEARS / FONDO DE GARANTÍA AGRARIA Y PESQUERA DE LAS ISLAS BALEARES (FOGAIBA)",
+     "presupuesto": 3500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/934071"
+    },
+    {
+     "titulo": "Actuaciones de eficiencia energética en edificios existentes en el sector terciario (Programa PREE TERCIARIO), procedente del Fondo Nacional de Eficiencia Energética",
+     "organo": "ILLES BALEARS / DIRECCIÓN GENERAL DE ECONOMÍA CIRCULAR, TRANSICIÓN ENERGÉTICA Y CAMBIO CLIMÁTICO",
+     "presupuesto": 2608865,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952862"
+    },
+    {
+     "titulo": "convocatòria per concedir ajuts públics per al foment de l’economia social per mitjà del suport al manteniment dels llocs de treball de les empreses d’inserció i/o promotores d’aquestes pels anys 2025 i 2026.",
+     "organo": "ILLES BALEARS / DIRECCIÓN GENERAL DE COMERCIO Y EMPRESA",
+     "presupuesto": 2358000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952911"
+    },
+    {
+     "titulo": "Convocatoria de la línea de préstamos participativos para financiar proyectos de inversión de base tecnológica desarrollados por pequeñas y medianas empresas (pymes) en las Islas Baleares.",
+     "organo": "ILLES BALEARS / AGENCIA DE DESARROLLO REGIONAL DE LAS ILLES BALEARS (ADRBALEARS)",
+     "presupuesto": 1865000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950974"
+    }
+   ]
+  },
+  "Mallorca": {
+   "provincia": "Mallorca",
+   "convocatorias": 54,
+   "estatales": 13,
+   "presupuesto": 28745098,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 6,
+    "Diputación / Cabildo / Consell": 5,
+    "Comunidad autónoma": 29,
+    "Estado": 13,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 2,
+   "por_sector": {
+    "agricultura": 17,
+    "peluqueria_estetica": 8,
+    "talleres_vehiculos": 8,
+    "transporte": 4,
+    "industria": 4,
+    "transporte_autonomo": 4,
+    "comercio": 3,
+    "construccion": 1,
+    "profesionales": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Llucmajor",
+     "convocatorias": 2
+    },
+    {
+     "nombre": "Santanyí",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Marratxí",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Palma",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Andratx",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "AYUDAS DESTINADAS A PROMOVER MODERNIZACIÓN DE LA ESTRUCTURA PRODUCTIVA Y DIGITAL DE LA ACTIVIDAD INDUSTRIAL 2027",
+     "organo": "ILLES BALEARS / DIRECCIÓN GENERAL DE POLÍTICA INDUSTRIAL",
+     "presupuesto": 4000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948708"
+    },
+    {
+     "titulo": "Ayudas de minimis, para el año 2026, para compensar el incremento del precio de los piensos en las explotaciones ganaderas de las Islas Baleares derivado de la guerra en Oriente Medio",
+     "organo": "ILLES BALEARS / FONDO DE GARANTÍA AGRARIA Y PESQUERA DE LAS ISLAS BALEARES (FOGAIBA)",
+     "presupuesto": 3500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/934071"
+    },
+    {
+     "titulo": "Actuaciones de eficiencia energética en edificios existentes en el sector terciario (Programa PREE TERCIARIO), procedente del Fondo Nacional de Eficiencia Energética",
+     "organo": "ILLES BALEARS / DIRECCIÓN GENERAL DE ECONOMÍA CIRCULAR, TRANSICIÓN ENERGÉTICA Y CAMBIO CLIMÁTICO",
+     "presupuesto": 2608865,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952862"
+    },
+    {
+     "titulo": "convocatòria per concedir ajuts públics per al foment de l’economia social per mitjà del suport al manteniment dels llocs de treball de les empreses d’inserció i/o promotores d’aquestes pels anys 2025 i 2026.",
+     "organo": "ILLES BALEARS / DIRECCIÓN GENERAL DE COMERCIO Y EMPRESA",
+     "presupuesto": 2358000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952911"
+    },
+    {
+     "titulo": "Convocatoria de la línea de préstamos participativos para financiar proyectos de inversión de base tecnológica desarrollados por pequeñas y medianas empresas (pymes) en las Islas Baleares.",
+     "organo": "ILLES BALEARS / AGENCIA DE DESARROLLO REGIONAL DE LAS ILLES BALEARS (ADRBALEARS)",
+     "presupuesto": 1865000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950974"
+    }
+   ]
+  },
+  "Menorca": {
+   "provincia": "Menorca",
+   "convocatorias": 48,
+   "estatales": 13,
+   "presupuesto": 28672138,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 0,
+    "Diputación / Cabildo / Consell": 6,
+    "Comunidad autónoma": 28,
+    "Estado": 13,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 2,
+   "por_sector": {
+    "agricultura": 19,
+    "peluqueria_estetica": 7,
+    "talleres_vehiculos": 7,
+    "industria": 3,
+    "transporte": 2,
+    "profesionales": 2,
+    "transporte_autonomo": 2,
+    "construccion": 1
+   },
+   "municipios": [],
+   "mas_dinero": [
+    {
+     "titulo": "AYUDAS DESTINADAS A PROMOVER MODERNIZACIÓN DE LA ESTRUCTURA PRODUCTIVA Y DIGITAL DE LA ACTIVIDAD INDUSTRIAL 2027",
+     "organo": "ILLES BALEARS / DIRECCIÓN GENERAL DE POLÍTICA INDUSTRIAL",
+     "presupuesto": 4000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948708"
+    },
+    {
+     "titulo": "Ayudas de minimis, para el año 2026, para compensar el incremento del precio de los piensos en las explotaciones ganaderas de las Islas Baleares derivado de la guerra en Oriente Medio",
+     "organo": "ILLES BALEARS / FONDO DE GARANTÍA AGRARIA Y PESQUERA DE LAS ISLAS BALEARES (FOGAIBA)",
+     "presupuesto": 3500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/934071"
+    },
+    {
+     "titulo": "Actuaciones de eficiencia energética en edificios existentes en el sector terciario (Programa PREE TERCIARIO), procedente del Fondo Nacional de Eficiencia Energética",
+     "organo": "ILLES BALEARS / DIRECCIÓN GENERAL DE ECONOMÍA CIRCULAR, TRANSICIÓN ENERGÉTICA Y CAMBIO CLIMÁTICO",
+     "presupuesto": 2608865,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952862"
+    },
+    {
+     "titulo": "convocatòria per concedir ajuts públics per al foment de l’economia social per mitjà del suport al manteniment dels llocs de treball de les empreses d’inserció i/o promotores d’aquestes pels anys 2025 i 2026.",
+     "organo": "ILLES BALEARS / DIRECCIÓN GENERAL DE COMERCIO Y EMPRESA",
+     "presupuesto": 2358000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952911"
+    },
+    {
+     "titulo": "Acuerdo del Consejo Ejecutivo, de 7 de diciembre de 2026, relativo a las bases que rigen la concesión de ayudas para promover prácticas sostenibles en las explotaciones agrarias de Menorca (CARB) y la convocatoria correspondiente a 2027",
+     "organo": "CONSEJO INSULAR DE MENORCA / CONSELL INSULAR DE MENORCA",
+     "presupuesto": 1900000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950088"
+    }
+   ]
+  },
+  "Almería": {
+   "provincia": "Almería",
+   "convocatorias": 45,
+   "estatales": 13,
+   "presupuesto": 377952916,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 3,
+    "Diputación / Cabildo / Consell": 2,
+    "Comunidad autónoma": 23,
+    "Estado": 13,
+    "Otros organismos": 4
+   },
+   "para_cualquier_negocio": 3,
+   "por_sector": {
+    "agricultura": 11,
+    "industria": 5,
+    "transporte": 4,
+    "construccion": 4,
+    "peluqueria_estetica": 4,
+    "talleres_vehiculos": 4,
+    "transporte_autonomo": 4,
+    "comercio": 1,
+    "hosteleria": 1,
+    "profesionales": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Almería",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Níjar",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Berja",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Resolución de 2 de diciembre de 2026, de la Dirección General de Ayudas Directas y de Mercados, por la que se convoca para el ejercicio 2027 la presentación de solicitudes de pago de la ayuda de los fondos y programas operativos por parte de las organizac",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE AGRICULTURA, PESCA, AGUA Y DESARROLLO RURAL",
+     "presupuesto": 136000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947393"
+    },
+    {
+     "titulo": "Resolución de 30 de septiembre de 2026 de la Dirección Gerencia del Servicio Andaluz de Empleo, por la que se efectúa la convocatoria de subvenciones para el ejercicio 2026, destinada a las personas jóvenes de 18 a 29 años, al amparo de la Orden de 29 de",
+     "organo": "ANDALUCÍA / SERVICIO ANDALUZ DE EMPLEO",
+     "presupuesto": 92000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/932785"
+    },
+    {
+     "titulo": "Resolucion 21 de diciembre de 2026 para la concesión de subvenciones a las inversiones forestales no productivas con destino a la prevención de incendios y a la gestión forestal sostenible cofinanciadas por Fondo Europeo Agrícola Desarroll Rural (FEA",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE SOSTENIBILIDAD Y MEDIO AMBIENTE",
+     "presupuesto": 40057892,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949440"
+    },
+    {
+     "titulo": "RESOLUCIÓN DE 21 DE DIC DE 2026 Fom.Trab.Aut. L.2 Orden 29.06.23 I.Activ",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO",
+     "presupuesto": 25000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950445"
+    },
+    {
+     "titulo": "ORDEN DE 18 DE DICIEMBRE DE 2026 BBRR_SUBVENIÓN CONCURRENCIA COMPETITIVA_ACCESIBILIDAD_2026",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE VIVIENDA, JUVENTUD Y ORDENACIÓN DEL TERRITORIO",
+     "presupuesto": 16900000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949801"
+    }
+   ]
+  },
+  "Cádiz": {
+   "provincia": "Cádiz",
+   "convocatorias": 44,
+   "estatales": 13,
+   "presupuesto": 377957567,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 1,
+    "Diputación / Cabildo / Consell": 4,
+    "Comunidad autónoma": 23,
+    "Estado": 13,
+    "Otros organismos": 3
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "agricultura": 8,
+    "peluqueria_estetica": 4,
+    "talleres_vehiculos": 4,
+    "transporte": 3,
+    "transporte_autonomo": 3,
+    "hosteleria": 2,
+    "industria": 2,
+    "construccion": 2,
+    "bares_restaurantes": 2,
+    "alojamiento": 2,
+    "comercio": 1,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "San Fernando",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Resolución de 2 de diciembre de 2026, de la Dirección General de Ayudas Directas y de Mercados, por la que se convoca para el ejercicio 2027 la presentación de solicitudes de pago de la ayuda de los fondos y programas operativos por parte de las organizac",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE AGRICULTURA, PESCA, AGUA Y DESARROLLO RURAL",
+     "presupuesto": 136000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947393"
+    },
+    {
+     "titulo": "Resolución de 30 de septiembre de 2026 de la Dirección Gerencia del Servicio Andaluz de Empleo, por la que se efectúa la convocatoria de subvenciones para el ejercicio 2026, destinada a las personas jóvenes de 18 a 29 años, al amparo de la Orden de 29 de",
+     "organo": "ANDALUCÍA / SERVICIO ANDALUZ DE EMPLEO",
+     "presupuesto": 92000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/932785"
+    },
+    {
+     "titulo": "Resolucion 21 de diciembre de 2026 para la concesión de subvenciones a las inversiones forestales no productivas con destino a la prevención de incendios y a la gestión forestal sostenible cofinanciadas por Fondo Europeo Agrícola Desarroll Rural (FEA",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE SOSTENIBILIDAD Y MEDIO AMBIENTE",
+     "presupuesto": 40057892,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949440"
+    },
+    {
+     "titulo": "RESOLUCIÓN DE 21 DE DIC DE 2026 Fom.Trab.Aut. L.2 Orden 29.06.23 I.Activ",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO",
+     "presupuesto": 25000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950445"
+    },
+    {
+     "titulo": "ORDEN DE 18 DE DICIEMBRE DE 2026 BBRR_SUBVENIÓN CONCURRENCIA COMPETITIVA_ACCESIBILIDAD_2026",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE VIVIENDA, JUVENTUD Y ORDENACIÓN DEL TERRITORIO",
+     "presupuesto": 16900000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949801"
+    }
+   ]
+  },
+  "Córdoba": {
+   "provincia": "Córdoba",
+   "convocatorias": 41,
+   "estatales": 13,
+   "presupuesto": 377781111,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 2,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 23,
+    "Estado": 13,
+    "Otros organismos": 2
+   },
+   "para_cualquier_negocio": 3,
+   "por_sector": {
+    "agricultura": 8,
+    "peluqueria_estetica": 4,
+    "talleres_vehiculos": 4,
+    "comercio": 3,
+    "transporte": 2,
+    "industria": 2,
+    "construccion": 2,
+    "transporte_autonomo": 2,
+    "alimentacion_artesana": 2,
+    "hosteleria": 1,
+    "bares_restaurantes": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Posadas",
+     "convocatorias": 2
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Resolución de 2 de diciembre de 2026, de la Dirección General de Ayudas Directas y de Mercados, por la que se convoca para el ejercicio 2027 la presentación de solicitudes de pago de la ayuda de los fondos y programas operativos por parte de las organizac",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE AGRICULTURA, PESCA, AGUA Y DESARROLLO RURAL",
+     "presupuesto": 136000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947393"
+    },
+    {
+     "titulo": "Resolución de 30 de septiembre de 2026 de la Dirección Gerencia del Servicio Andaluz de Empleo, por la que se efectúa la convocatoria de subvenciones para el ejercicio 2026, destinada a las personas jóvenes de 18 a 29 años, al amparo de la Orden de 29 de",
+     "organo": "ANDALUCÍA / SERVICIO ANDALUZ DE EMPLEO",
+     "presupuesto": 92000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/932785"
+    },
+    {
+     "titulo": "Resolucion 21 de diciembre de 2026 para la concesión de subvenciones a las inversiones forestales no productivas con destino a la prevención de incendios y a la gestión forestal sostenible cofinanciadas por Fondo Europeo Agrícola Desarroll Rural (FEA",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE SOSTENIBILIDAD Y MEDIO AMBIENTE",
+     "presupuesto": 40057892,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949440"
+    },
+    {
+     "titulo": "RESOLUCIÓN DE 21 DE DIC DE 2026 Fom.Trab.Aut. L.2 Orden 29.06.23 I.Activ",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO",
+     "presupuesto": 25000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950445"
+    },
+    {
+     "titulo": "ORDEN DE 18 DE DICIEMBRE DE 2026 BBRR_SUBVENIÓN CONCURRENCIA COMPETITIVA_ACCESIBILIDAD_2026",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE VIVIENDA, JUVENTUD Y ORDENACIÓN DEL TERRITORIO",
+     "presupuesto": 16900000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949801"
+    }
+   ]
+  },
+  "Granada": {
+   "provincia": "Granada",
+   "convocatorias": 45,
+   "estatales": 13,
+   "presupuesto": 386299879,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 2,
+    "Diputación / Cabildo / Consell": 2,
+    "Comunidad autónoma": 24,
+    "Estado": 13,
+    "Otros organismos": 4
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "agricultura": 8,
+    "peluqueria_estetica": 6,
+    "talleres_vehiculos": 6,
+    "transporte": 4,
+    "construccion": 4,
+    "transporte_autonomo": 4,
+    "comercio": 2,
+    "hosteleria": 2,
+    "industria": 2,
+    "bares_restaurantes": 2,
+    "alojamiento": 2,
+    "profesionales": 1,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Monachil",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Caniles",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Resolución de 2 de diciembre de 2026, de la Dirección General de Ayudas Directas y de Mercados, por la que se convoca para el ejercicio 2027 la presentación de solicitudes de pago de la ayuda de los fondos y programas operativos por parte de las organizac",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE AGRICULTURA, PESCA, AGUA Y DESARROLLO RURAL",
+     "presupuesto": 136000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947393"
+    },
+    {
+     "titulo": "Resolución de 30 de septiembre de 2026 de la Dirección Gerencia del Servicio Andaluz de Empleo, por la que se efectúa la convocatoria de subvenciones para el ejercicio 2026, destinada a las personas jóvenes de 18 a 29 años, al amparo de la Orden de 29 de",
+     "organo": "ANDALUCÍA / SERVICIO ANDALUZ DE EMPLEO",
+     "presupuesto": 92000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/932785"
+    },
+    {
+     "titulo": "Resolucion 21 de diciembre de 2026 para la concesión de subvenciones a las inversiones forestales no productivas con destino a la prevención de incendios y a la gestión forestal sostenible cofinanciadas por Fondo Europeo Agrícola Desarroll Rural (FEA",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE SOSTENIBILIDAD Y MEDIO AMBIENTE",
+     "presupuesto": 40057892,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949440"
+    },
+    {
+     "titulo": "RESOLUCIÓN DE 21 DE DIC DE 2026 Fom.Trab.Aut. L.2 Orden 29.06.23 I.Activ",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO",
+     "presupuesto": 25000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950445"
+    },
+    {
+     "titulo": "ORDEN DE 18 DE DICIEMBRE DE 2026 BBRR_SUBVENIÓN CONCURRENCIA COMPETITIVA_ACCESIBILIDAD_2026",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE VIVIENDA, JUVENTUD Y ORDENACIÓN DEL TERRITORIO",
+     "presupuesto": 16900000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949801"
+    }
+   ]
+  },
+  "Huelva": {
+   "provincia": "Huelva",
+   "convocatorias": 43,
+   "estatales": 13,
+   "presupuesto": 377931688,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 1,
+    "Diputación / Cabildo / Consell": 5,
+    "Comunidad autónoma": 23,
+    "Estado": 13,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 3,
+   "por_sector": {
+    "agricultura": 8,
+    "peluqueria_estetica": 5,
+    "talleres_vehiculos": 5,
+    "transporte": 2,
+    "industria": 2,
+    "construccion": 2,
+    "transporte_autonomo": 2,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Gibraleón",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Resolución de 2 de diciembre de 2026, de la Dirección General de Ayudas Directas y de Mercados, por la que se convoca para el ejercicio 2027 la presentación de solicitudes de pago de la ayuda de los fondos y programas operativos por parte de las organizac",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE AGRICULTURA, PESCA, AGUA Y DESARROLLO RURAL",
+     "presupuesto": 136000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947393"
+    },
+    {
+     "titulo": "Resolución de 30 de septiembre de 2026 de la Dirección Gerencia del Servicio Andaluz de Empleo, por la que se efectúa la convocatoria de subvenciones para el ejercicio 2026, destinada a las personas jóvenes de 18 a 29 años, al amparo de la Orden de 29 de",
+     "organo": "ANDALUCÍA / SERVICIO ANDALUZ DE EMPLEO",
+     "presupuesto": 92000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/932785"
+    },
+    {
+     "titulo": "Resolucion 21 de diciembre de 2026 para la concesión de subvenciones a las inversiones forestales no productivas con destino a la prevención de incendios y a la gestión forestal sostenible cofinanciadas por Fondo Europeo Agrícola Desarroll Rural (FEA",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE SOSTENIBILIDAD Y MEDIO AMBIENTE",
+     "presupuesto": 40057892,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949440"
+    },
+    {
+     "titulo": "RESOLUCIÓN DE 21 DE DIC DE 2026 Fom.Trab.Aut. L.2 Orden 29.06.23 I.Activ",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO",
+     "presupuesto": 25000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950445"
+    },
+    {
+     "titulo": "ORDEN DE 18 DE DICIEMBRE DE 2026 BBRR_SUBVENIÓN CONCURRENCIA COMPETITIVA_ACCESIBILIDAD_2026",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE VIVIENDA, JUVENTUD Y ORDENACIÓN DEL TERRITORIO",
+     "presupuesto": 16900000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949801"
+    }
+   ]
+  },
+  "Jaén": {
+   "provincia": "Jaén",
+   "convocatorias": 44,
+   "estatales": 13,
+   "presupuesto": 378799688,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 3,
+    "Diputación / Cabildo / Consell": 4,
+    "Comunidad autónoma": 23,
+    "Estado": 13,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 3,
+   "por_sector": {
+    "agricultura": 11,
+    "peluqueria_estetica": 5,
+    "talleres_vehiculos": 4,
+    "comercio": 2,
+    "transporte": 2,
+    "industria": 2,
+    "construccion": 2,
+    "transporte_autonomo": 2,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Andújar",
+     "convocatorias": 2
+    },
+    {
+     "nombre": "Úbeda",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Resolución de 2 de diciembre de 2026, de la Dirección General de Ayudas Directas y de Mercados, por la que se convoca para el ejercicio 2027 la presentación de solicitudes de pago de la ayuda de los fondos y programas operativos por parte de las organizac",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE AGRICULTURA, PESCA, AGUA Y DESARROLLO RURAL",
+     "presupuesto": 136000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947393"
+    },
+    {
+     "titulo": "Resolución de 30 de septiembre de 2026 de la Dirección Gerencia del Servicio Andaluz de Empleo, por la que se efectúa la convocatoria de subvenciones para el ejercicio 2026, destinada a las personas jóvenes de 18 a 29 años, al amparo de la Orden de 29 de",
+     "organo": "ANDALUCÍA / SERVICIO ANDALUZ DE EMPLEO",
+     "presupuesto": 92000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/932785"
+    },
+    {
+     "titulo": "Resolucion 21 de diciembre de 2026 para la concesión de subvenciones a las inversiones forestales no productivas con destino a la prevención de incendios y a la gestión forestal sostenible cofinanciadas por Fondo Europeo Agrícola Desarroll Rural (FEA",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE SOSTENIBILIDAD Y MEDIO AMBIENTE",
+     "presupuesto": 40057892,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949440"
+    },
+    {
+     "titulo": "RESOLUCIÓN DE 21 DE DIC DE 2026 Fom.Trab.Aut. L.2 Orden 29.06.23 I.Activ",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO",
+     "presupuesto": 25000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950445"
+    },
+    {
+     "titulo": "ORDEN DE 18 DE DICIEMBRE DE 2026 BBRR_SUBVENIÓN CONCURRENCIA COMPETITIVA_ACCESIBILIDAD_2026",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE VIVIENDA, JUVENTUD Y ORDENACIÓN DEL TERRITORIO",
+     "presupuesto": 16900000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949801"
+    }
+   ]
+  },
+  "Málaga": {
+   "provincia": "Málaga",
+   "convocatorias": 42,
+   "estatales": 13,
+   "presupuesto": 378701688,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 4,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 23,
+    "Estado": 13,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "agricultura": 8,
+    "peluqueria_estetica": 5,
+    "talleres_vehiculos": 5,
+    "transporte": 4,
+    "transporte_autonomo": 4,
+    "industria": 2,
+    "construccion": 2,
+    "hosteleria": 1,
+    "alojamiento": 1,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Benalmádena",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Villanueva del Trabuco",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Marbella",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Humilladero",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Resolución de 2 de diciembre de 2026, de la Dirección General de Ayudas Directas y de Mercados, por la que se convoca para el ejercicio 2027 la presentación de solicitudes de pago de la ayuda de los fondos y programas operativos por parte de las organizac",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE AGRICULTURA, PESCA, AGUA Y DESARROLLO RURAL",
+     "presupuesto": 136000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947393"
+    },
+    {
+     "titulo": "Resolución de 30 de septiembre de 2026 de la Dirección Gerencia del Servicio Andaluz de Empleo, por la que se efectúa la convocatoria de subvenciones para el ejercicio 2026, destinada a las personas jóvenes de 18 a 29 años, al amparo de la Orden de 29 de",
+     "organo": "ANDALUCÍA / SERVICIO ANDALUZ DE EMPLEO",
+     "presupuesto": 92000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/932785"
+    },
+    {
+     "titulo": "Resolucion 21 de diciembre de 2026 para la concesión de subvenciones a las inversiones forestales no productivas con destino a la prevención de incendios y a la gestión forestal sostenible cofinanciadas por Fondo Europeo Agrícola Desarroll Rural (FEA",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE SOSTENIBILIDAD Y MEDIO AMBIENTE",
+     "presupuesto": 40057892,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949440"
+    },
+    {
+     "titulo": "RESOLUCIÓN DE 21 DE DIC DE 2026 Fom.Trab.Aut. L.2 Orden 29.06.23 I.Activ",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO",
+     "presupuesto": 25000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950445"
+    },
+    {
+     "titulo": "ORDEN DE 18 DE DICIEMBRE DE 2026 BBRR_SUBVENIÓN CONCURRENCIA COMPETITIVA_ACCESIBILIDAD_2026",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE VIVIENDA, JUVENTUD Y ORDENACIÓN DEL TERRITORIO",
+     "presupuesto": 16900000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949801"
+    }
+   ]
+  },
+  "Sevilla": {
+   "provincia": "Sevilla",
+   "convocatorias": 52,
+   "estatales": 13,
+   "presupuesto": 379576812,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 14,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 23,
+    "Estado": 13,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 3,
+   "por_sector": {
+    "agricultura": 8,
+    "peluqueria_estetica": 7,
+    "talleres_vehiculos": 7,
+    "transporte": 3,
+    "transporte_autonomo": 3,
+    "comercio": 2,
+    "industria": 2,
+    "construccion": 2,
+    "alimentacion_artesana": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Sevilla",
+     "convocatorias": 11
+    },
+    {
+     "nombre": "Valencina de la Concepción",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Utrera",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "El Viso del Alcor",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Resolución de 2 de diciembre de 2026, de la Dirección General de Ayudas Directas y de Mercados, por la que se convoca para el ejercicio 2027 la presentación de solicitudes de pago de la ayuda de los fondos y programas operativos por parte de las organizac",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE AGRICULTURA, PESCA, AGUA Y DESARROLLO RURAL",
+     "presupuesto": 136000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947393"
+    },
+    {
+     "titulo": "Resolución de 30 de septiembre de 2026 de la Dirección Gerencia del Servicio Andaluz de Empleo, por la que se efectúa la convocatoria de subvenciones para el ejercicio 2026, destinada a las personas jóvenes de 18 a 29 años, al amparo de la Orden de 29 de",
+     "organo": "ANDALUCÍA / SERVICIO ANDALUZ DE EMPLEO",
+     "presupuesto": 92000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/932785"
+    },
+    {
+     "titulo": "Resolucion 21 de diciembre de 2026 para la concesión de subvenciones a las inversiones forestales no productivas con destino a la prevención de incendios y a la gestión forestal sostenible cofinanciadas por Fondo Europeo Agrícola Desarroll Rural (FEA",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE SOSTENIBILIDAD Y MEDIO AMBIENTE",
+     "presupuesto": 40057892,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949440"
+    },
+    {
+     "titulo": "RESOLUCIÓN DE 21 DE DIC DE 2026 Fom.Trab.Aut. L.2 Orden 29.06.23 I.Activ",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO",
+     "presupuesto": 25000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950445"
+    },
+    {
+     "titulo": "ORDEN DE 18 DE DICIEMBRE DE 2026 BBRR_SUBVENIÓN CONCURRENCIA COMPETITIVA_ACCESIBILIDAD_2026",
+     "organo": "ANDALUCÍA / CONSEJERÍA DE VIVIENDA, JUVENTUD Y ORDENACIÓN DEL TERRITORIO",
+     "presupuesto": 16900000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949801"
+    }
+   ]
+  },
+  "Murcia": {
+   "provincia": "Murcia",
+   "convocatorias": 61,
+   "estatales": 14,
+   "presupuesto": 44914340,
+   "sin_presupuesto": 1,
+   "por_ambito": {
+    "Ayuntamiento": 6,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 39,
+    "Estado": 14,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 19,
+   "por_sector": {
+    "comercio": 7,
+    "peluqueria_estetica": 4,
+    "talleres_vehiculos": 4,
+    "hosteleria": 3,
+    "transporte": 3,
+    "agricultura": 2,
+    "construccion": 2,
+    "alojamiento": 2,
+    "transporte_autonomo": 2,
+    "alimentacion_artesana": 2,
+    "industria": 1,
+    "profesionales": 1,
+    "bares_restaurantes": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Fuente Álamo de Murcia",
+     "convocatorias": 2
+    },
+    {
+     "nombre": "Caravaca de la Cruz",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "San Javier",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Yecla",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Los Alcázares",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "Ayudas para la contratación de doctores, tecnólogos y gestores de i+d+i noveles y jóvenes con titulación de formación profesional de grado superior, cofinanciadas por el Fondo Social Europeo Plus dentro del Programa Región de Murcia FSE+ 2021-2027",
+     "organo": "REGIÓN DE MURCIA / FUNDACIÓN SÉNECA (AGENCIA REGIONAL DE CIENCIA Y TECNOLOGÍA)",
+     "presupuesto": 7500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953006"
+    },
+    {
+     "titulo": "Resolución de la Directora General del Servicio Regional de Empleo y Formación, por la que se aprueba la convocatoria 2026 de subvenciones públicas, destinadas a la financiación de proyectos integrales de empleo para colectivos vulnerables.",
+     "organo": "REGIÓN DE MURCIA / SERVICIO REGIONAL DE EMPLEO Y FORMACIÓN (SEF)",
+     "presupuesto": 6000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/932858"
+    },
+    {
+     "titulo": "ORDEN DE LA CONVOCATORIA DEL AÑO 2027 DE LAS LÍNEAS DE AYUDA CORRESPONDIENTES A LA INTERVENCIÓN DE DESARROLLO RURAL (PEPAC 2023-2027) “6613 ZONAS CON LIMITACIONES NATURALES U OTRAS LIMITACIONES ESPECÍFICAS” EN LA REGIÓN DE MURCIA.",
+     "organo": "REGIÓN DE MURCIA / CONSEJERÍA DE AGUA, AGRICULTURA, GANADERÍA Y PESCA",
+     "presupuesto": 4789167,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939417"
+    },
+    {
+     "titulo": "Resolución de 23 de diciembre de 2026, del Director del Instituto de Fomento de la Región de Murcia, por delegación, de convocatoria de tramitación anticipada para 2027 y 2028 para PYMES para el apoyo a inversiones productivas y tecnologicas. IPRO.",
+     "organo": "REGIÓN DE MURCIA / INSTITUTO DE FOMENTO DE LA REGIÓN DE MURCIA (INFO)",
+     "presupuesto": 4500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951505"
+    },
+    {
+     "titulo": "RESOLUCIÓN DEL DIRECTOR GENERAL DEL ICA POR LA QUE SE CONVOCA LA CONCESIÓN DE AYUDAS ECONÓMICAS, EN RÉGIMEN DE CONCURRENCIA NO COMPETITIVA, DESTINADAS AL FORTALECIMIENTO DE LA INDUSTRIA AUDIOVISUAL EN LA REGIÓN DE MURCIA.",
+     "organo": "REGIÓN DE MURCIA / INSTITUTO DE INDUSTRIAS CULTURALES Y DE LAS ARTES DE LA REGIÓN DE MURCIA ( ICA )",
+     "presupuesto": 3500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939315"
+    }
+   ]
+  },
+  "Ceuta": {
+   "provincia": "Ceuta",
+   "convocatorias": 27,
+   "estatales": 16,
+   "presupuesto": 2570403,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 0,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 9,
+    "Estado": 16,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 2,
+   "por_sector": {
+    "peluqueria_estetica": 11,
+    "talleres_vehiculos": 10,
+    "hosteleria": 1,
+    "industria": 1,
+    "construccion": 1,
+    "profesionales": 1
+   },
+   "municipios": [],
+   "mas_dinero": [
+    {
+     "titulo": "PROGRAMA DE SUBVENCIONES A LAS AGENCIAS DE VIAJE DE CEUTA PARA INCENTIVAR LA LLEGADA DE TURISTAS A LA CIUDAD AUTÓNOMA MEDIANTE LA COMERCIALIZACIÓN DE LA NOVENAA FASE DE LA PROMOCIÓN “CEUTA EMOCIONA”",
+     "organo": "CIUDAD AUTÓNOMA DE CEUTA / SERVICIOS TURÍSTICOS DE CEUTA SLU",
+     "presupuesto": 500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949103"
+    },
+    {
+     "titulo": "8 CONV DE AYUDAS PARA LA CREACIÓN Y/O AMPLIACIÓN DE PROYECTOS EMPRESARIALES INNOVADORES DENTRO DEL OBJ ESPECIFICO 1.3. EN EL MARCO DEL PROGRAMA FEDER CEUTA 2021-2027, OBJETIVO POLÍTICO 1.",
+     "organo": "CIUDAD AUTÓNOMA DE CEUTA / PROCESA SOCIEDAD DE DESARROLLO DE CEUTA",
+     "presupuesto": 350000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947156"
+    },
+    {
+     "titulo": "9ª CONV DE AYUDAS PARA LA CREACIÓN Y/O AMPLIACIÓN DE PROYECTOS EMPRESARIALES INNOVADORES DENTRO DEL OBJ ESPECIFICO 1.3. EN EL MARCO DEL PROGRAMA FEDER CEUTA 2021-2027, OBJETIVO POLÍTICO 1.",
+     "organo": "CIUDAD AUTÓNOMA DE CEUTA / PROCESA SOCIEDAD DE DESARROLLO DE CEUTA",
+     "presupuesto": 350000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947272"
+    },
+    {
+     "titulo": "7ª CONVOCATORIA DE AYUDAS A LA CONTRATACIÓN INDEFINIDA, PERSONAS DESEMPLEADAS,PROGRAMA FSE + PARA CEUTA PERÍODO 2021-2027 PRIORIDAD 1 OBJETIVO ESPECÍFICO ESO4.1 MEDIDA 1.A.03.",
+     "organo": "CIUDAD AUTÓNOMA DE CEUTA / PROCESA SOCIEDAD DE DESARROLLO DE CEUTA",
+     "presupuesto": 300000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947121"
+    },
+    {
+     "titulo": "8ª CONVOCATORIA DE AYUDAS A LA CONTRATACIÓN INDEFINIDA, PERSONAS DESEMPLEADAS,PROGRAMA FSE + PARA CEUTA PERÍODO 2021-2027 PRIORIDAD 1 OBJETIVO ESPECÍFICO ESO4.1 MEDIDA 1.A.03.",
+     "organo": "CIUDAD AUTÓNOMA DE CEUTA / PROCESA SOCIEDAD DE DESARROLLO DE CEUTA",
+     "presupuesto": 300000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947122"
+    }
+   ]
+  },
+  "Melilla": {
+   "provincia": "Melilla",
+   "convocatorias": 21,
+   "estatales": 13,
+   "presupuesto": 3079860,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 0,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 6,
+    "Estado": 13,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 2,
+   "por_sector": {
+    "peluqueria_estetica": 7,
+    "talleres_vehiculos": 7,
+    "hosteleria": 5,
+    "transporte": 5,
+    "bares_restaurantes": 5,
+    "alojamiento": 5,
+    "transporte_autonomo": 5,
+    "comercio": 4,
+    "profesionales": 4,
+    "construccion": 3,
+    "industria": 1
+   },
+   "municipios": [],
+   "mas_dinero": [
+    {
+     "titulo": "CONVOCATORIA DEL RÉGIMEN DE AYUDAS PARA PROYECTOS DE INVERSIÓN EN LOCALES COMERCIALES Y DE SERVICIOS EN MELILLA.AÑO 2026",
+     "organo": "CIUDAD AUTÓNOMA DE MELILLA / CONSEJERÍA DE ECONOMÍA, COMERCIO, INNOVACIÓN TECNOLÓGICA, TURISMO Y FOMENTO",
+     "presupuesto": 750000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/934240"
+    },
+    {
+     "titulo": "CONVOCATORIA EXTRAORDINARIA DE AYUDAS A PROYECTOS DE INVERSION EN LA CIUDAD DE MELILLA – AYUDAS INVERSION -. AÑO 2026",
+     "organo": "CIUDAD AUTÓNOMA DE MELILLA / CONSEJERÍA DE ECONOMÍA, COMERCIO, INNOVACIÓN TECNOLÓGICA, TURISMO Y FOMENTO",
+     "presupuesto": 600000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/934137"
+    },
+    {
+     "titulo": "CONVOCATORIA EXTRAORDINARIA DEL RÉGIMEN DE AYUDAS PARA EL FOMENTO DEL EMPLEO Y AUTOEMPLEO EN MELILLA. AÑO 2026",
+     "organo": "CIUDAD AUTÓNOMA DE MELILLA / CONSEJERÍA DE ECONOMÍA, COMERCIO, INNOVACIÓN TECNOLÓGICA, TURISMO Y FOMENTO",
+     "presupuesto": 530000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/934154"
+    },
+    {
+     "titulo": "CONVOCATORIA DEL RÉGIMEN DE AYUDAS A LA CREACION, AMPLIACION Y DIVERSIFICACIÓN DE PYMES, ESPECIALMENTE JOVENES. AÑO 2026",
+     "organo": "CIUDAD AUTÓNOMA DE MELILLA / CONSEJERÍA DE ECONOMÍA, COMERCIO, INNOVACIÓN TECNOLÓGICA, TURISMO Y FOMENTO",
+     "presupuesto": 500000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/934621"
+    },
+    {
+     "titulo": "Convocatoria pública de subvenciones destinadas a la realización de operaciones de formación en el marco de la \"ESCUELA DE HOSTELERÍA” de la Ciudad Autónoma de Melilla. Anualidad 2026-27",
+     "organo": "CIUDAD AUTÓNOMA DE MELILLA / CONSEJERÍA DE ECONOMÍA, COMERCIO, INNOVACIÓN TECNOLÓGICA, TURISMO Y FOMENTO",
+     "presupuesto": 369000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939195"
+    }
+   ]
+  },
+  "El Hierro": {
+   "provincia": "El Hierro",
+   "convocatorias": 57,
+   "estatales": 14,
+   "presupuesto": 253899063,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 0,
+    "Diputación / Cabildo / Consell": 14,
+    "Comunidad autónoma": 26,
+    "Estado": 14,
+    "Otros organismos": 3
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "agricultura": 23,
+    "peluqueria_estetica": 4,
+    "talleres_vehiculos": 4,
+    "transporte": 3,
+    "industria": 3,
+    "construccion": 3,
+    "transporte_autonomo": 3,
+    "comercio": 1,
+    "hosteleria": 1,
+    "profesionales": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1
+   },
+   "municipios": [],
+   "mas_dinero": [
+    {
+     "titulo": "ORDEN DE LA CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA POR LA QUE SE CONVOCA PARA LA CAMPAÑA 2027 LA “AYUDA A LOS PRODUCTORES DE PLÁTANO IGP”",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+     "presupuesto": 141100000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953056"
+    },
+    {
+     "titulo": "ORDEN Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria por la que se convoca para la campaña 2027 la Acción I.1“Ayuda a la comercialización de frutas, hortalizas, raíces y tubérculos, flores y plantas vivas recolectadas en Canarias",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+     "presupuesto": 24296982,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953068"
+    },
+    {
+     "titulo": "Convocatoria anticipada sobre erupción del Volcán Tajogaite en La Palma",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA",
+     "presupuesto": 22733398,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953156"
+    },
+    {
+     "titulo": "CONVOCATORIA SUBVENCIONES EJECUCIÓN PLANES FORMACIÓN PERSONAS TRABAJADORAS OCUPADAS 2026",
+     "organo": "CANARIAS / SERVICIO CANARIO DE EMPLEO",
+     "presupuesto": 16000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/938897"
+    },
+    {
+     "titulo": "Subvenciones a proyectos de desarrollo y fabricación de tecnologías estratégicas fundamentales y emergentes, y sus respectivas cadenas de valor en el marco del Reglamento STEP",
+     "organo": "CANARIAS / CONSEJERÍA DE UNIVERSIDADES, CIENCIA E INNOVACIÓN Y CULTURA",
+     "presupuesto": 9000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936158"
+    }
+   ]
+  },
+  "Fuerteventura": {
+   "provincia": "Fuerteventura",
+   "convocatorias": 43,
+   "estatales": 14,
+   "presupuesto": 248265028,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 1,
+    "Diputación / Cabildo / Consell": 1,
+    "Comunidad autónoma": 26,
+    "Estado": 14,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 2,
+   "por_sector": {
+    "agricultura": 14,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "transporte": 2,
+    "industria": 2,
+    "construccion": 2,
+    "transporte_autonomo": 2
+   },
+   "municipios": [
+    {
+     "nombre": "Betancuria",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "ORDEN DE LA CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA POR LA QUE SE CONVOCA PARA LA CAMPAÑA 2027 LA “AYUDA A LOS PRODUCTORES DE PLÁTANO IGP”",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+     "presupuesto": 141100000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953056"
+    },
+    {
+     "titulo": "ORDEN Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria por la que se convoca para la campaña 2027 la Acción I.1“Ayuda a la comercialización de frutas, hortalizas, raíces y tubérculos, flores y plantas vivas recolectadas en Canarias",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+     "presupuesto": 24296982,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953068"
+    },
+    {
+     "titulo": "Convocatoria anticipada sobre erupción del Volcán Tajogaite en La Palma",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA",
+     "presupuesto": 22733398,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953156"
+    },
+    {
+     "titulo": "CONVOCATORIA SUBVENCIONES EJECUCIÓN PLANES FORMACIÓN PERSONAS TRABAJADORAS OCUPADAS 2026",
+     "organo": "CANARIAS / SERVICIO CANARIO DE EMPLEO",
+     "presupuesto": 16000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/938897"
+    },
+    {
+     "titulo": "Subvenciones a proyectos de desarrollo y fabricación de tecnologías estratégicas fundamentales y emergentes, y sus respectivas cadenas de valor en el marco del Reglamento STEP",
+     "organo": "CANARIAS / CONSEJERÍA DE UNIVERSIDADES, CIENCIA E INNOVACIÓN Y CULTURA",
+     "presupuesto": 9000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936158"
+    }
+   ]
+  },
+  "Gran Canaria": {
+   "provincia": "Gran Canaria",
+   "convocatorias": 55,
+   "estatales": 14,
+   "presupuesto": 259641391,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 1,
+    "Diputación / Cabildo / Consell": 11,
+    "Comunidad autónoma": 26,
+    "Estado": 14,
+    "Otros organismos": 3
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "agricultura": 20,
+    "transporte": 4,
+    "transporte_autonomo": 4,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "industria": 2,
+    "construccion": 2
+   },
+   "municipios": [
+    {
+     "nombre": "Agüimes",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "ORDEN DE LA CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA POR LA QUE SE CONVOCA PARA LA CAMPAÑA 2027 LA “AYUDA A LOS PRODUCTORES DE PLÁTANO IGP”",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+     "presupuesto": 141100000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953056"
+    },
+    {
+     "titulo": "ORDEN Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria por la que se convoca para la campaña 2027 la Acción I.1“Ayuda a la comercialización de frutas, hortalizas, raíces y tubérculos, flores y plantas vivas recolectadas en Canarias",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+     "presupuesto": 24296982,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953068"
+    },
+    {
+     "titulo": "Convocatoria anticipada sobre erupción del Volcán Tajogaite en La Palma",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA",
+     "presupuesto": 22733398,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953156"
+    },
+    {
+     "titulo": "CONVOCATORIA SUBVENCIONES EJECUCIÓN PLANES FORMACIÓN PERSONAS TRABAJADORAS OCUPADAS 2026",
+     "organo": "CANARIAS / SERVICIO CANARIO DE EMPLEO",
+     "presupuesto": 16000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/938897"
+    },
+    {
+     "titulo": "Subvenciones a proyectos de desarrollo y fabricación de tecnologías estratégicas fundamentales y emergentes, y sus respectivas cadenas de valor en el marco del Reglamento STEP",
+     "organo": "CANARIAS / CONSEJERÍA DE UNIVERSIDADES, CIENCIA E INNOVACIÓN Y CULTURA",
+     "presupuesto": 9000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936158"
+    }
+   ]
+  },
+  "La Gomera": {
+   "provincia": "La Gomera",
+   "convocatorias": 46,
+   "estatales": 14,
+   "presupuesto": 249569156,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 0,
+    "Diputación / Cabildo / Consell": 3,
+    "Comunidad autónoma": 26,
+    "Estado": 14,
+    "Otros organismos": 3
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "agricultura": 14,
+    "transporte": 3,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "transporte_autonomo": 3,
+    "industria": 2,
+    "construccion": 2,
+    "comercio": 1
+   },
+   "municipios": [],
+   "mas_dinero": [
+    {
+     "titulo": "ORDEN DE LA CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA POR LA QUE SE CONVOCA PARA LA CAMPAÑA 2027 LA “AYUDA A LOS PRODUCTORES DE PLÁTANO IGP”",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+     "presupuesto": 141100000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953056"
+    },
+    {
+     "titulo": "ORDEN Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria por la que se convoca para la campaña 2027 la Acción I.1“Ayuda a la comercialización de frutas, hortalizas, raíces y tubérculos, flores y plantas vivas recolectadas en Canarias",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+     "presupuesto": 24296982,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953068"
+    },
+    {
+     "titulo": "Convocatoria anticipada sobre erupción del Volcán Tajogaite en La Palma",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA",
+     "presupuesto": 22733398,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953156"
+    },
+    {
+     "titulo": "CONVOCATORIA SUBVENCIONES EJECUCIÓN PLANES FORMACIÓN PERSONAS TRABAJADORAS OCUPADAS 2026",
+     "organo": "CANARIAS / SERVICIO CANARIO DE EMPLEO",
+     "presupuesto": 16000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/938897"
+    },
+    {
+     "titulo": "Subvenciones a proyectos de desarrollo y fabricación de tecnologías estratégicas fundamentales y emergentes, y sus respectivas cadenas de valor en el marco del Reglamento STEP",
+     "organo": "CANARIAS / CONSEJERÍA DE UNIVERSIDADES, CIENCIA E INNOVACIÓN Y CULTURA",
+     "presupuesto": 9000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936158"
+    }
+   ]
+  },
+  "La Palma": {
+   "provincia": "La Palma",
+   "convocatorias": 51,
+   "estatales": 14,
+   "presupuesto": 249036796,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 5,
+    "Diputación / Cabildo / Consell": 3,
+    "Comunidad autónoma": 26,
+    "Estado": 14,
+    "Otros organismos": 3
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "agricultura": 15,
+    "peluqueria_estetica": 5,
+    "talleres_vehiculos": 5,
+    "transporte": 2,
+    "industria": 2,
+    "construccion": 2,
+    "transporte_autonomo": 2,
+    "comercio": 1,
+    "hosteleria": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Breña Alta",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Tazacorte",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Barlovento",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Los Llanos de Aridane",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "El Paso",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "ORDEN DE LA CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA POR LA QUE SE CONVOCA PARA LA CAMPAÑA 2027 LA “AYUDA A LOS PRODUCTORES DE PLÁTANO IGP”",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+     "presupuesto": 141100000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953056"
+    },
+    {
+     "titulo": "ORDEN Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria por la que se convoca para la campaña 2027 la Acción I.1“Ayuda a la comercialización de frutas, hortalizas, raíces y tubérculos, flores y plantas vivas recolectadas en Canarias",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+     "presupuesto": 24296982,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953068"
+    },
+    {
+     "titulo": "Convocatoria anticipada sobre erupción del Volcán Tajogaite en La Palma",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA",
+     "presupuesto": 22733398,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953156"
+    },
+    {
+     "titulo": "CONVOCATORIA SUBVENCIONES EJECUCIÓN PLANES FORMACIÓN PERSONAS TRABAJADORAS OCUPADAS 2026",
+     "organo": "CANARIAS / SERVICIO CANARIO DE EMPLEO",
+     "presupuesto": 16000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/938897"
+    },
+    {
+     "titulo": "Subvenciones a proyectos de desarrollo y fabricación de tecnologías estratégicas fundamentales y emergentes, y sus respectivas cadenas de valor en el marco del Reglamento STEP",
+     "organo": "CANARIAS / CONSEJERÍA DE UNIVERSIDADES, CIENCIA E INNOVACIÓN Y CULTURA",
+     "presupuesto": 9000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936158"
+    }
+   ]
+  },
+  "Lanzarote": {
+   "provincia": "Lanzarote",
+   "convocatorias": 44,
+   "estatales": 14,
+   "presupuesto": 248367669,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 0,
+    "Diputación / Cabildo / Consell": 3,
+    "Comunidad autónoma": 26,
+    "Estado": 14,
+    "Otros organismos": 1
+   },
+   "para_cualquier_negocio": 2,
+   "por_sector": {
+    "agricultura": 13,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "transporte": 2,
+    "industria": 2,
+    "construccion": 2,
+    "transporte_autonomo": 2
+   },
+   "municipios": [],
+   "mas_dinero": [
+    {
+     "titulo": "ORDEN DE LA CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA POR LA QUE SE CONVOCA PARA LA CAMPAÑA 2027 LA “AYUDA A LOS PRODUCTORES DE PLÁTANO IGP”",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+     "presupuesto": 141100000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953056"
+    },
+    {
+     "titulo": "ORDEN Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria por la que se convoca para la campaña 2027 la Acción I.1“Ayuda a la comercialización de frutas, hortalizas, raíces y tubérculos, flores y plantas vivas recolectadas en Canarias",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+     "presupuesto": 24296982,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953068"
+    },
+    {
+     "titulo": "Convocatoria anticipada sobre erupción del Volcán Tajogaite en La Palma",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA",
+     "presupuesto": 22733398,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953156"
+    },
+    {
+     "titulo": "CONVOCATORIA SUBVENCIONES EJECUCIÓN PLANES FORMACIÓN PERSONAS TRABAJADORAS OCUPADAS 2026",
+     "organo": "CANARIAS / SERVICIO CANARIO DE EMPLEO",
+     "presupuesto": 16000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/938897"
+    },
+    {
+     "titulo": "Subvenciones a proyectos de desarrollo y fabricación de tecnologías estratégicas fundamentales y emergentes, y sus respectivas cadenas de valor en el marco del Reglamento STEP",
+     "organo": "CANARIAS / CONSEJERÍA DE UNIVERSIDADES, CIENCIA E INNOVACIÓN Y CULTURA",
+     "presupuesto": 9000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936158"
+    }
+   ]
+  },
+  "Tenerife": {
+   "provincia": "Tenerife",
+   "convocatorias": 53,
+   "estatales": 14,
+   "presupuesto": 250330796,
+   "sin_presupuesto": 0,
+   "por_ambito": {
+    "Ayuntamiento": 5,
+    "Diputación / Cabildo / Consell": 5,
+    "Comunidad autónoma": 26,
+    "Estado": 14,
+    "Otros organismos": 3
+   },
+   "para_cualquier_negocio": 4,
+   "por_sector": {
+    "agricultura": 16,
+    "transporte": 3,
+    "industria": 3,
+    "peluqueria_estetica": 3,
+    "talleres_vehiculos": 3,
+    "transporte_autonomo": 3,
+    "construccion": 2,
+    "comercio": 1,
+    "hosteleria": 1,
+    "bares_restaurantes": 1,
+    "alojamiento": 1
+   },
+   "municipios": [
+    {
+     "nombre": "Santiago del Teide",
+     "convocatorias": 2
+    },
+    {
+     "nombre": "Güímar",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Adeje",
+     "convocatorias": 1
+    },
+    {
+     "nombre": "Arafo",
+     "convocatorias": 1
+    }
+   ],
+   "mas_dinero": [
+    {
+     "titulo": "ORDEN DE LA CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA POR LA QUE SE CONVOCA PARA LA CAMPAÑA 2027 LA “AYUDA A LOS PRODUCTORES DE PLÁTANO IGP”",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+     "presupuesto": 141100000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953056"
+    },
+    {
+     "titulo": "ORDEN Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria por la que se convoca para la campaña 2027 la Acción I.1“Ayuda a la comercialización de frutas, hortalizas, raíces y tubérculos, flores y plantas vivas recolectadas en Canarias",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y AGUAS",
+     "presupuesto": 24296982,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953068"
+    },
+    {
+     "titulo": "Convocatoria anticipada sobre erupción del Volcán Tajogaite en La Palma",
+     "organo": "CANARIAS / CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA",
+     "presupuesto": 22733398,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/953156"
+    },
+    {
+     "titulo": "CONVOCATORIA SUBVENCIONES EJECUCIÓN PLANES FORMACIÓN PERSONAS TRABAJADORAS OCUPADAS 2026",
+     "organo": "CANARIAS / SERVICIO CANARIO DE EMPLEO",
+     "presupuesto": 16000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/938897"
+    },
+    {
+     "titulo": "Subvenciones a proyectos de desarrollo y fabricación de tecnologías estratégicas fundamentales y emergentes, y sus respectivas cadenas de valor en el marco del Reglamento STEP",
+     "organo": "CANARIAS / CONSEJERÍA DE UNIVERSIDADES, CIENCIA E INNOVACIÓN Y CULTURA",
+     "presupuesto": 9000000,
+     "ficha": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936158"
+    }
+   ]
+  }
+ },
+ "ayuntamientos_sin_provincia": 16
+}
